@@ -1,0 +1,71 @@
+0SECTION       TITLE subcomponent dump routine
+NULL           ===============================
+1TISIGINFO     Dump Event "gpf" (00000004) Received
+1TIDATETIMEUTC Date: 2026/12/15 at 16:04:12:891 (UTC)
+1TIDATETIME    Date: 2026/12/15 at 11:04:12:891
+1TIFILENAME    Javacore filename:    /opt/IBM/WebSphere/AppServer/profiles/AppSrv01/javacore.20261215.110412.891.0001.txt
+1TIREQFLAGS    Request Flags: 0x81 (exclusive+prepwalk)
+1TIPROCESSID   Process ID: 89412 (0x15D44)
+NULL           ------------------------------------------------------------------------
+0SECTION       GPINFO subcomponent dump routine
+NULL           ================================
+2XHOSLEVEL     OS Level         : Red Hat Enterprise Linux release 8.10 (Ootpa)
+3XHNUMCPUS     Number of CPUs   : 8
+NULL           ------------------------------------------------------------------------
+0SECTION       ENVINFO subcomponent dump routine
+NULL           =================================
+1CIJAVAVERSION JRE 1.8.0 Linux amd64-64 (build 8.0.8.20 - pxa6480sr8fp20-20240111_01(SR8 FP20))
+1CIVMNAME      IBM J9 VM
+1CIJITMODES    JIT enabled, AOT enabled, FSD disabled
+1CISTARTTIME   JVM start time: 2026/12/10 at 04:15:00:000
+1CIPROCESSID   Process ID: 89412 (0x15D44)
+1CICMDLINE     /opt/IBM/WebSphere/AppServer/java/8.0/bin/java -Xgcpolicy:optthruput -Xms4096m -Xmx8192m -XX:-UseContainerSupport -Xdump:heap:events=systhrow,filter=java/lang/OutOfMemoryError,range=1..1,file=/dumps/heapdump.%Y%m%d.%H%M%S.%pid.%seq.phd -Xdump:system:events=gpf+abort,range=1..2,file=/dumps/core.%Y%m%d.%H%M%S.%pid.%seq.dmp -agentpath:/opt/dynatrace/oneagent/agent/lib64/liboneagentproc.so -javaagent:/opt/opentelemetry/opentelemetry-javaagent.jar com.ibm.wsspi.bootstrap.WSPreLauncher -nosplash -application com.ibm.ws.bootstrap.WSLauncher com.ibm.ws.runtime.WsServer /opt/IBM/WebSphere/AppServer/profiles/AppSrv01/config Cell01 Node01 server1
+1CIUSERARGS    UserArgs:
+2CIUSERARG               -Xgcpolicy:optthruput
+2CIUSERARG               -Xms4096m
+2CIUSERARG               -Xmx8192m
+2CIUSERARG               -XX:-UseContainerSupport
+2CIUSERARG               -Xdump:heap:events=systhrow,filter=java/lang/OutOfMemoryError,range=1..1,file=/dumps/heapdump.%Y%m%d.%H%M%S.%pid.%seq.phd
+2CIUSERARG               -Xdump:system:events=gpf+abort,range=1..2,file=/dumps/core.%Y%m%d.%H%M%S.%pid.%seq.dmp
+2CIUSERARG               -agentpath:/opt/dynatrace/oneagent/agent/lib64/liboneagentproc.so
+2CIUSERARG               -javaagent:/opt/opentelemetry/opentelemetry-javaagent.jar
+2CIUSERARG               -Dws.ext.dirs=/opt/IBM/WebSphere/AppServer/java/8.0/lib
+NULL           
+1CIRLIMITS     Resource Limits:
+2CIRLIMIT               RLIMIT_CORE:
+3CIRLIMIT                 Soft limit: 1048576 (bytes)
+3CIRLIMIT                 Hard limit: unlimited
+2CIRLIMIT               RLIMIT_DATA:
+3CIRLIMIT                 Soft limit: unlimited
+3CIRLIMIT                 Hard limit: unlimited
+NULL           
+1CICGROUPS     cgroup information:
+2CICGROUPS     cgroup version: v2
+3CICGRPINFO    cgroup support: FALSE
+3CICGRPINFO    cpu_quota_us: 400000
+3CICGRPINFO    cpu_period_us: 100000
+3CICGRPINFO    cpu_shares: 2048
+3CICGRPINFO    cpu_throttled_count: 812
+3CICGRPINFO    cpu_throttle_us: 14205000
+NULL           
+1CISYSINFO     Linux System Info:
+2CISYSINFO     core_pattern: |/usr/lib/systemd/systemd-coredump %P %u %g %s %t %c %h %e
+NULL           ------------------------------------------------------------------------
+0SECTION       MEMORY subcomponent dump routine
+NULL           ================================
+1STHEAPSPACE   Type: Flat
+1STHEAPTOTAL   Total memory: 8589934592 (8192 MB)
+1STHEAPINUSE   Heap memory in use: 5368709120 (5120 MB)
+1STHEAPFREE    Free heap memory: 3221225472 (3072 MB)
+NULL           ------------------------------------------------------------------------
+0SECTION       DUMP subcomponent dump routine
+NULL           ==============================
+1XDDUMP        Dump Agent Settings
+2XDAGENT               Dump Event: systhrow
+3XDFILTER              Filter: java/lang/OutOfMemoryError
+3XDNAME                Dump Name: /dumps/heapdump.%Y%m%d.%H%M%S.%pid.%seq.phd
+3XDRANGE               Range: 1..1
+2XDAGENT               Dump Event: gpf+abort
+3XDNAME                Dump Name: /dumps/core.%Y%m%d.%H%M%S.%pid.%seq.dmp
+3XDRANGE               Range: 1..2
+NULL

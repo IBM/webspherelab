@@ -1,0 +1,2482 @@
+0SECTION       TITLE subcomponent dump routine
+NULL           ===============================
+1TICHARSET     UTF-8
+1TISIGINFO     Dump Event "user" (00004000) received
+1TIDATETIMEUTC Date: 2026/12/16 at 19:50:39:494 (UTC)
+1TIDATETIME    Date: 2026/12/16 at 11:50:39:494
+1TITIMEZONE    Timezone: UTC-8 (PST)
+1TINANOTIME    System nanotime: 308943264989405
+1TIFILENAME    Javacore filename:    /tmp/jc/matrix/semeru-certified-11/nogc/javacore.20261216.115039.308504.0001.txt
+1TIREQFLAGS    Request Flags: 0x41 (exclusive+preempt)
+1TIPREPSTATE   Prep State: 0x84 (exclusive_vm_access+trace_disabled)
+NULL           ------------------------------------------------------------------------
+0SECTION       GPINFO subcomponent dump routine
+NULL           ================================
+2XHOSLEVEL     OS Level         : Linux 4.18.0-553.197.1.el8_10.x86_64
+2XHCPUS        Processors -
+3XHCPUARCH       Architecture   : amd64
+3XHNUMCPUS       How Many       : 8
+3XHNUMASUP       NUMA is either not supported or has been disabled by user
+NULL
+1XHERROR2      Register dump section only produced for SIGSEGV, SIGILL or SIGFPE.
+NULL
+NULL           ------------------------------------------------------------------------
+0SECTION       ENVINFO subcomponent dump routine
+NULL           =================================
+1CIJAVAVERSION JRE 11 Linux amd64-64 (build 11.0.23+9)
+1CIVMVERSION   20240522_919
+1CIJ9VMTAG     openj9-0.44.0
+1CIJ9VMVERSION b0699311c7
+1CIJITVERSION  j9jit_20240522_2256_
+1CIOMRVERSION  254af5a04_CMPRSS
+1CIJCLVERSION  656fa737c3 based on jdk-11.0.23+9
+1CIVENDOR      IBM Corporation
+1CIPRODUCT     IBM Semeru Runtime Certified Edition
+1CIEXTVERSION  11.0.23.0
+1CIJITMODES    JIT enabled, AOT enabled, FSD disabled, HCR enabled
+1CIRUNNINGAS   Running as an embedded JVM
+1CIVMIDLESTATE VM Idle State: ACTIVE
+1CICONTINFO    Running in container : FALSE
+1CICGRPINFO    JVM support for cgroups enabled : TRUE
+1CISTARTTIME   JVM start time: 2026/12/16 at 11:50:35:988
+1CISTARTNANO   JVM start nanotime: 308939758183393
+1CIPROCESSID   Process ID: 308504 (0x4B518)
+1CICMDLINE     /usr/bin/Semeru11/bin/java -Xgcpolicy:nogc -Xms64m -Xmx256m -cp /tmp/jc/app SampleApp quiet
+1CIJAVAHOMEDIR Java Home Dir:   /usr/bin/Semeru11
+1CIJAVADLLDIR  Java DLL Dir:    /usr/bin/Semeru11/bin
+1CISYSCP       Sys Classpath:   
+1CIUSERARGS    UserArgs:
+2CIUSERARG               -Xoptionsfile=/usr/bin/Semeru11/lib/options.default
+2CIUSERARG               -Xlockword:mode=default,noLockword=java/lang/String,noLockword=java/util/MapEntry,noLockword=java/util/HashMap$Entry,noLockword=org/apache/harmony/luni/util/ModifiedMap$Entry,noLockword=java/util/Hashtable$Entry,noLockword=java/lang/invoke/MethodType,noLockword=java/lang/invoke/MethodHandle,noLockword=java/lang/invoke/CollectHandle,noLockword=java/lang/invoke/ConstructorHandle,noLockword=java/lang/invoke/ConvertHandle,noLockword=java/lang/invoke/ArgumentConversionHandle,noLockword=java/lang/invoke/AsTypeHandle,noLockword=java/lang/invoke/ExplicitCastHandle,noLockword=java/lang/invoke/FilterReturnHandle,noLockword=java/lang/invoke/DirectHandle,noLockword=java/lang/invoke/ReceiverBoundHandle,noLockword=java/lang/invoke/DynamicInvokerHandle,noLockword=java/lang/invoke/FieldHandle,noLockword=java/lang/invoke/FieldGetterHandle,noLockword=java/lang/invoke/FieldSetterHandle,noLockword=java/lang/invoke/StaticFieldGetterHandle,noLockword=java/lang/invoke/StaticFieldSetterHandle,noLockword=java/lang/invoke/IndirectHandle,noLockword=java/lang/invoke/InterfaceHandle,noLockword=java/lang/invoke/VirtualHandle,noLockword=java/lang/invoke/PrimitiveHandle,noLockword=java/lang/invoke/InvokeExactHandle,noLockword=java/lang/invoke/InvokeGenericHandle,noLockword=java/lang/invoke/VarargsCollectorHandle,noLockword=java/lang/invoke/ThunkTuple
+2CIUSERARG               -XX:+EnsureHashed:java/lang/Class,java/lang/Thread
+2CIUSERARG               -Xjcl:jclse29
+2CIUSERARG               -Dcom.ibm.oti.vm.bootstrap.library.path=/usr/bin/Semeru11/lib/default:/usr/bin/Semeru11/lib
+2CIUSERARG               -Dsun.boot.library.path=/usr/bin/Semeru11/lib/default:/usr/bin/Semeru11/lib
+2CIUSERARG               -Djava.library.path=/usr/bin/Semeru11/lib/default:/usr/bin/Semeru11/lib:/usr/lib64:/usr/lib
+2CIUSERARG               -Djava.home=/usr/bin/Semeru11
+2CIUSERARG               -Duser.dir=/tmp/jc/matrix/semeru-certified-11/nogc
+2CIUSERARG               -Xgcpolicy:nogc
+2CIUSERARG               -Xms64m
+2CIUSERARG               -Xmx256m
+2CIUSERARG               -Djava.class.path=/tmp/jc/app
+2CIUSERARG               -Dsun.java.command=SampleApp quiet
+2CIUSERARG               -Dsun.java.launcher=SUN_STANDARD
+2CIUSERARG               -Dsun.java.launcher.pid=308504
+NULL
+1CIUSERLIMITS  User Limits (in bytes except for NOFILE and NPROC)
+NULL           ------------------------------------------------------------------------
+NULL           type                            soft limit           hard limit
+2CIUSERLIMIT   RLIMIT_AS                        unlimited            unlimited
+2CIUSERLIMIT   RLIMIT_CORE                      unlimited            unlimited
+2CIUSERLIMIT   RLIMIT_CPU                       unlimited            unlimited
+2CIUSERLIMIT   RLIMIT_DATA                      unlimited            unlimited
+2CIUSERLIMIT   RLIMIT_FSIZE                     unlimited            unlimited
+2CIUSERLIMIT   RLIMIT_LOCKS                     unlimited            unlimited
+2CIUSERLIMIT   RLIMIT_MEMLOCK                   unlimited            unlimited
+2CIUSERLIMIT   RLIMIT_NOFILE                      1048576              1048576
+2CIUSERLIMIT   RLIMIT_NPROC                         62865                62865
+2CIUSERLIMIT   RLIMIT_RSS                       unlimited            unlimited
+2CIUSERLIMIT   RLIMIT_STACK                       8388608            unlimited
+2CIUSERLIMIT   RLIMIT_MSGQUEUE                     819200               819200
+2CIUSERLIMIT   RLIMIT_NICE                              0                    0
+2CIUSERLIMIT   RLIMIT_RTPRIO                            0                    0
+2CIUSERLIMIT   RLIMIT_SIGPENDING                    62865                62865
+NULL
+1CIENVVARS     Environment Variables
+NULL           ------------------------------------------------------------------------
+2CIENVVAR      LS_COLORS=rs=0:di=38;5;33:ln=38;5;51:mh=00:pi=40;38;5;11:so=38;5;13:do=38;5;5:bd=48;5;232;38;5;11:cd=48;5;232;38;5;3:or=48;5;232;38;5;9:mi=01;05;37;41:su=48;5;196;38;5;15:sg=48;5;11;38;5;16:ca=48;5;196;38;5;226:tw=48;5;10;38;5;16:ow=48;5;10;38;5;21:st=48;5;21;38;5;15:ex=38;5;40:*.tar=38;5;9:*.tgz=38;5;9:*.arc=38;5;9:*.arj=38;5;9:*.taz=38;5;9:*.lha=38;5;9:*.lz4=38;5;9:*.lzh=38;5;9:*.lzma=38;5;9:*.tlz=38;5;9:*.txz=38;5;9:*.tzo=38;5;9:*.t7z=38;5;9:*.zip=38;5;9:*.z=38;5;9:*.dz=38;5;9:*.gz=38;5;9:*.lrz=38;5;9:*.lz=38;5;9:*.lzo=38;5;9:*.xz=38;5;9:*.zst=38;5;9:*.tzst=38;5;9:*.bz2=38;5;9:*.bz=38;5;9:*.tbz=38;5;9:*.tbz2=38;5;9:*.tz=38;5;9:*.deb=38;5;9:*.rpm=38;5;9:*.jar=38;5;9:*.war=38;5;9:*.ear=38;5;9:*.sar=38;5;9:*.rar=38;5;9:*.alz=38;5;9:*.ace=38;5;9:*.zoo=38;5;9:*.cpio=38;5;9:*.7z=38;5;9:*.rz=38;5;9:*.cab=38;5;9:*.wim=38;5;9:*.swm=38;5;9:*.dwm=38;5;9:*.esd=38;5;9:*.jpg=38;5;13:*.jpeg=38;5;13:*.mjpg=38;5;13:*.mjpeg=38;5;13:*.gif=38;5;13:*.bmp=38;5;13:*.pbm=38;5;13:*.pgm=38;5;13:*.ppm=38;5;13:*.tga=38;5;13:*.xbm=38;5;13:*.xpm=38;5;13:*.tif=38;5;13:*.tiff=38;5;13:*.png=38;5;13:*.svg=38;5;13:*.svgz=38;5;13:*.mng=38;5;13:*.pcx=38;5;13:*.mov=38;5;13:*.mpg=38;5;13:*.mpeg=38;5;13:*.m2v=38;5;13:*.mkv=38;5;13:*.webm=38;5;13:*.ogm=38;5;13:*.mp4=38;5;13:*.m4v=38;5;13:*.mp4v=38;5;13:*.vob=38;5;13:*.qt=38;5;13:*.nuv=38;5;13:*.wmv=38;5;13:*.asf=38;5;13:*.rm=38;5;13:*.rmvb=38;5;13:*.flc=38;5;13:*.avi=38;5;13:*.fli=38;5;13:*.flv=38;5;13:*.gl=38;5;13:*.dl=38;5;13:*.xcf=38;5;13:*.xwd=38;5;13:*.yuv=38;5;13:*.cgm=38;5;13:*.emf=38;5;13:*.ogv=38;5;13:*.ogx=38;5;13:*.aac=38;5;45:*.au=38;5;45:*.flac=38;5;45:*.m4a=38;5;45:*.mid=38;5;45:*.midi=38;5;45:*.mka=38;5;45:*.mp3=38;5;45:*.mpc=38;5;45:*.ogg=38;5;45:*.ra=38;5;45:*.wav=38;5;45:*.oga=38;5;45:*.opus=38;5;45:*.spx=38;5;45:*.xspf=38;5;45:
+2CIENVVAR      SSH_CONNECTION=192.0.2.10 57471 192.0.2.20 22
+2CIENVVAR      LANG=en_US.UTF-8
+2CIENVVAR      HISTCONTROL=ignoredups
+2CIENVVAR      DISPLAY=localhost:10.0
+2CIENVVAR      HOSTNAME=sample.ibm.com
+2CIENVVAR      OLDPWD=/tmp/jc/matrix/semeru-certified-11/metronome
+2CIENVVAR      OFFICECLI_NO_AUTO_INSTALL=1
+2CIENVVAR      EDITOR=vim
+2CIENVVAR      BOBSHELL_API_KEY=REDACTED
+2CIENVVAR      JAVA_HOME=/opt/IBM/WebSphere_855/AppServer/java/jre
+2CIENVVAR      S_COLORS=auto
+2CIENVVAR      which_declare=declare -f
+2CIENVVAR      XDG_SESSION_ID=54
+2CIENVVAR      USER=root
+2CIENVVAR      PWD=/tmp/jc/matrix/semeru-certified-11/nogc
+2CIENVVAR      SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+2CIENVVAR      HOME=/root
+2CIENVVAR      SSH_CLIENT=192.0.2.10 57471 22
+2CIENVVAR      BOB_SUPERVISED=1
+2CIENVVAR      XDG_DATA_DIRS=/root/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+2CIENVVAR      BOB_API_KEY=REDACTED
+2CIENVVAR      SSH_TTY=/dev/pts/0
+2CIENVVAR      MAIL=/var/spool/mail/root
+2CIENVVAR      TERM=xterm
+2CIENVVAR      SHELL=/bin/bash
+2CIENVVAR      BOB_SESSION=1
+2CIENVVAR      OFFICECLI_SKIP_UPDATE=1
+2CIENVVAR      SHLVL=3
+2CIENVVAR      GDK_BACKEND=x11
+2CIENVVAR      LOGNAME=root
+2CIENVVAR      DBUS_SESSION_BUS_ADDRESS=unix:abstract=/tmp/dbus-REDACTED,guid=REDACTED
+2CIENVVAR      XDG_RUNTIME_DIR=/run/user/0
+2CIENVVAR      PATH=/root/wlp_24.0.0.6/wlp/bin:/usr/bin:/opt/IBM/WebSphere_855/AppServer/java/jre/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/var/lib/snapd/snap/bin:/root/bin
+2CIENVVAR      MCP_USE_ANONYMIZED_TELEMETRY=false
+2CIENVVAR      HISTSIZE=1000
+2CIENVVAR      LESSOPEN=||/usr/bin/lesspipe.sh %s
+2CIENVVAR      LE_WORKING_DIR=/root/.acme.sh
+2CIENVVAR      BASH_FUNC_which%%=() {  ( alias;
+ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@
+}
+2CIENVVAR      _=/usr/bin/Semeru11/bin/java
+2CIENVVAR      OPENJ9_JAVA_COMMAND_LINE=/usr/bin/Semeru11/bin/java -Xgcpolicy:nogc -Xms64m -Xmx256m -cp /tmp/jc/app SampleApp quiet
+NULL
+1CISYSINFO     System Information
+NULL           ------------------------------------------------------------------------
+2CISYSINFO     Hypervisor name = KVM
+2CISYSINFO     /proc/sys/kernel/core_pattern = |/usr/local/bin/core-compress %p %e %t
+2CISYSINFO     /proc/sys/kernel/core_uses_pid = 1
+NULL
+1CICPUINFO     CPU Information
+NULL           ------------------------------------------------------------------------
+2CIPHYSCPU     Physical CPUs: 8
+2CIONLNCPU     Online CPUs: 8
+2CIBOUNDCPU    Bound CPUs: 8
+2CIACTIVECPU   Active CPUs: 0
+2CITARGETCPU   Target CPUs: 8
+2CIJITFEATURE  CPU features (JIT): fpu cx8 cmov mmx sse sse2 sse3 ssse3 fma sse4_1 sse4_2 popcnt aesni osxsave avx avx2 fdp_excptn_only rdt_m
+2CIAOTFEATURE  CPU features (AOT): fpu cx8 cmov mmx sse sse2 sse3 ssse3 fma sse4_1 sse4_2 popcnt aesni osxsave avx avx2 fdp_excptn_only rdt_m
+NULL
+1CICGRPINFO    Cgroup Information
+NULL           ------------------------------------------------------------------------
+2CICGRPINFO    subsystem : cpuset
+2CICGRPINFO    cgroup name : /
+3CICGRPINFO        CPU exclusive : 1
+3CICGRPINFO        Mem exclusive : 1
+3CICGRPINFO        CPUs : 0-7
+3CICGRPINFO        Mems : 0
+2CICGRPINFO    subsystem : memory
+2CICGRPINFO    cgroup name : /user.slice/user-0.slice/session-54.scope
+3CICGRPINFO        Memory Limit : Not Set
+3CICGRPINFO        Memory + Swap Limit : Not Set
+3CICGRPINFO        Memory Usage : 5469650944 bytes
+3CICGRPINFO        Memory + Swap Usage : 5469650944 bytes
+3CICGRPINFO        Memory Max Usage : 6022647808 bytes
+3CICGRPINFO        Memory + Swap Max Usage : 6022647808 bytes
+3CICGRPINFO        Memory limit exceeded count : 0
+3CICGRPINFO        Memory + Swap limit exceeded count : 0
+3CICGRPINFO        OOM Killer Disabled : 0
+3CICGRPINFO        Under OOM : 0
+2CICGRPINFO    subsystem : cpu
+2CICGRPINFO    cgroup name : /user.slice
+3CICGRPINFO        CPU Period : 100000 microseconds
+3CICGRPINFO        CPU Quota : Not Set
+3CICGRPINFO        CPU Shares : 1024
+3CICGRPINFO        Period intervals elapsed count : 0
+3CICGRPINFO        Throttled count : 0
+3CICGRPINFO        Total throttle time : 0 nanoseconds
+NULL
+NULL           ------------------------------------------------------------------------
+0SECTION       NATIVEMEMINFO subcomponent dump routine
+NULL           =================================
+0MEMUSER
+1MEMUSER       JRE: 841,869,816 bytes / 4994 allocations
+1MEMUSER       |
+2MEMUSER       +--VM: 569,005,328 bytes / 4757 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--Classes: 71,755,904 bytes / 191 allocations
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--Shared Class Cache: 67,108,960 bytes / 2 allocations
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--Other: 4,646,944 bytes / 189 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--Modules: 556,848 bytes / 2226 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--Memory Manager (GC): 273,829,480 bytes / 424 allocations
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--Java Heap: 268,496,896 bytes / 1 allocation
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--Other: 5,332,584 bytes / 423 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--Threads: 13,518,328 bytes / 152 allocations
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--Java Stack: 327,384 bytes / 25 allocations
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--Native Stack: 12,976,128 bytes / 26 allocations
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--Other: 214,816 bytes / 101 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--Trace: 239,744 bytes / 291 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--JVMTI: 17,776 bytes / 13 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--JNI: 37,176 bytes / 56 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--Port Library: 207,844,488 bytes / 79 allocations
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--Unused <32bit allocation regions: 207,832,864 bytes / 1 allocation
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--Other: 11,624 bytes / 78 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--Other: 1,205,584 bytes / 1325 allocations
+1MEMUSER       |
+2MEMUSER       +--JIT: 272,853,120 bytes / 224 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--JIT Code Cache: 268,435,456 bytes / 1 allocation
+2MEMUSER       |  |
+3MEMUSER       |  +--JIT Data Cache: 2,097,216 bytes / 1 allocation
+2MEMUSER       |  |
+3MEMUSER       |  +--Other: 2,320,448 bytes / 222 allocations
+1MEMUSER       |
+2MEMUSER       +--Class Libraries: 11,368 bytes / 13 allocations
+2MEMUSER       |  |
+3MEMUSER       |  +--VM Class Libraries: 11,368 bytes / 13 allocations
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--sun.misc.Unsafe: 2,128 bytes / 1 allocation
+3MEMUSER       |  |  |
+4MEMUSER       |  |  +--Other: 9,240 bytes / 12 allocations
+NULL
+NULL           ------------------------------------------------------------------------
+0SECTION       MEMINFO subcomponent dump routine
+NULL           =================================
+NULL
+1STHEAPTYPE    Object Memory
+NULL           id                 start              end                size               space/region
+1STHEAPSPACE   0x00007F735C10D6A0         --                 --                 --         Flat
+1STHEAPREGION  0x00007F735C10D770 0x00000000F0000000 0x00000000F4000000 0x0000000004000000 Flat/Tenured Region
+NULL
+1STHEAPTOTAL   Total memory:                    67108864 (0x0000000004000000)
+1STHEAPINUSE   Total memory in use:               946696 (0x00000000000E7208)
+1STHEAPFREE    Total memory free:               66162168 (0x0000000003F18DF8)
+NULL
+1STSEGTYPE     Internal Memory
+NULL           segment            start              alloc              end                type       size
+1STSEGMENT     0x00007F735C105AF0 0x00007F732C4F2030 0x00007F732C53F900 0x00007F732C5F2030 0x00800040 0x0000000000100000
+1STSEGMENT     0x00007F735C105708 0x00007F7344782030 0x00007F7344882010 0x00007F7344882030 0x00800040 0x0000000000100000
+NULL
+1STSEGTOTAL    Total memory:                     2097152 (0x0000000000200000)
+1STSEGINUSE    Total memory in use:              1366192 (0x000000000014D8B0)
+1STSEGFREE     Total memory free:                 730960 (0x00000000000B2750)
+NULL
+1STSEGTYPE     Class Memory
+NULL           segment            start              alloc              end                type       size
+1STSEGMENT     0x00007F72DC00F670 0x00000000001778E0 0x0000000000177D58 0x0000000000177D58 0x00010040 0x0000000000000478
+1STSEGMENT     0x00007F72DC00F5A8 0x00000000001C8538 0x00000000001D0538 0x00000000001D0538 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F72DC00F4E0 0x00000000001C04E8 0x00000000001C84E8 0x00000000001C84E8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F72DC00F418 0x00000000001C0070 0x00000000001C0498 0x00000000001C0498 0x00010040 0x0000000000000428
+1STSEGMENT     0x00007F72DC00F350 0x00000000001B3788 0x00000000001BB788 0x00000000001BB788 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F72DC00F288 0x00000000001AB738 0x00000000001B3738 0x00000000001B3738 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C260F20 0x00000000001A36E8 0x00000000001AB6E8 0x00000000001AB6E8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C260E58 0x000000000019B698 0x00000000001A3698 0x00000000001A3698 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C260D90 0x0000000000193648 0x000000000019B648 0x000000000019B648 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C260CC8 0x00007F732C45F030 0x00007F732C45F670 0x00007F732C47F030 0x00020040 0x0000000000020000
+1STSEGMENT     0x00007F735C260C00 0x000000000018B5F8 0x00000000001935F8 0x00000000001935F8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C260B38 0x00000000001835A8 0x000000000018B5A8 0x000000000018B5A8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C260A70 0x000000000017B558 0x0000000000183558 0x0000000000183558 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C2609A8 0x000000000016F890 0x0000000000177890 0x0000000000177890 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C2608E0 0x000000000014D0F8 0x00000000001550F8 0x00000000001550F8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C260818 0x00000000001450A8 0x000000000014D0A8 0x000000000014D0A8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1A4180 0x000000000013D058 0x0000000000145058 0x0000000000145058 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1A40B8 0x0000000000131390 0x0000000000139390 0x0000000000139390 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1A3FF0 0x0000000000129340 0x0000000000131340 0x0000000000131340 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1A3F28 0x00000000001212F0 0x00000000001292F0 0x00000000001292F0 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1A3E60 0x00000000001192A0 0x00000000001212A0 0x00000000001212A0 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1A3D98 0x0000000000111250 0x0000000000119250 0x0000000000119250 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1A3CD0 0x0000000000109200 0x0000000000111200 0x0000000000111200 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1A3C08 0x00000000000F9988 0x0000000000101988 0x0000000000101988 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1A3B40 0x00000000000F1938 0x00000000000F9938 0x00000000000F9938 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1A3A78 0x00000000000E98E8 0x00000000000F18E8 0x00000000000F18E8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C195FD0 0x00000000000E1898 0x00000000000E9898 0x00000000000E9898 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C195F08 0x00000000000D9848 0x00000000000E1848 0x00000000000E1848 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C195E40 0x00000000000D17F8 0x00000000000D97F8 0x00000000000D97F8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C195D78 0x00000000000C97A8 0x00000000000D17A8 0x00000000000D17A8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C195CB0 0x00000000000C1758 0x00000000000C9758 0x00000000000C9758 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C195BE8 0x00000000000B9708 0x00000000000C1708 0x00000000000C1708 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C195B20 0x00000000000B16B8 0x00000000000B96B8 0x00000000000B96B8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C195A58 0x00000000000A9668 0x00000000000B1668 0x00000000000B1668 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C195990 0x00000000000A1618 0x00000000000A9618 0x00000000000A9618 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1958C8 0x00000000000995C8 0x00000000000A15C8 0x00000000000A15C8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C191BF0 0x0000000000091578 0x0000000000099578 0x0000000000099578 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C191B28 0x0000000000089528 0x0000000000091528 0x0000000000091528 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C191A60 0x00000000000814D8 0x00000000000894D8 0x00000000000894D8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C191998 0x0000000000079488 0x0000000000081488 0x0000000000081488 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1918D0 0x0000000000071438 0x0000000000079438 0x0000000000079438 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C191808 0x00000000000693E8 0x00000000000713E8 0x00000000000713E8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C191740 0x0000000000061398 0x0000000000069398 0x0000000000069398 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C191678 0x0000000000059348 0x0000000000061348 0x0000000000061348 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1915B0 0x00000000000512F8 0x00000000000592F8 0x00000000000592F8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1914E8 0x00000000000492A8 0x00000000000512A8 0x00000000000512A8 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C183750 0x00007F735BDE7410 0x00007F735BDE7AF8 0x00007F735BDE7AF8 0x04020104 0x0000000000000718
+1STSEGMENT     0x00007F735C183688 0x00007F735BDE6D10 0x00007F735BDE73C8 0x00007F735BDE73C8 0x04200104 0x00000000000006E8
+1STSEGMENT     0x00007F735C1835C0 0x0000000000041258 0x0000000000049258 0x0000000000049258 0x00010040 0x0000000000008000
+1STSEGMENT     0x00007F735C1834F8 0x00007F730C24C4E0 0x00007F730C25B3C8 0x00007F730FFFFFF8 0x00020104 0x0000000003DB3B18
+1STSEGMENT     0x00007F735C183430 0x00007F730C22C758 0x00007F730C24C4E0 0x00007F730C24C4E0 0x00020104 0x000000000001FD88
+1STSEGMENT     0x00007F735C183368 0x00007F730C20CEB0 0x00007F730C22C758 0x00007F730C22C758 0x00020104 0x000000000001F8A8
+1STSEGMENT     0x00007F735C1832A0 0x00007F730C1ED020 0x00007F730C20CEB0 0x00007F730C20CEB0 0x00020104 0x000000000001FE90
+1STSEGMENT     0x00007F735C1831D8 0x00007F730C1CD800 0x00007F730C1ED020 0x00007F730C1ED020 0x00020104 0x000000000001F820
+1STSEGMENT     0x00007F735C183110 0x00007F730C1ADB78 0x00007F730C1CD800 0x00007F730C1CD800 0x00020104 0x000000000001FC88
+1STSEGMENT     0x00007F735C183048 0x00007F730C18E4F8 0x00007F730C1ADB78 0x00007F730C1ADB78 0x00020104 0x000000000001F680
+1STSEGMENT     0x00007F735C106810 0x00007F730C16EAA0 0x00007F730C18E4F8 0x00007F730C18E4F8 0x00020104 0x000000000001FA58
+1STSEGMENT     0x00007F735C106748 0x00007F730C14F4F8 0x00007F730C16EAA0 0x00007F730C16EAA0 0x00020104 0x000000000001F5A8
+1STSEGMENT     0x00007F735C106680 0x00007F730C12FD40 0x00007F730C14F4F8 0x00007F730C14F4F8 0x00020104 0x000000000001F7B8
+1STSEGMENT     0x00007F735C1065B8 0x00007F730C110948 0x00007F730C12FD40 0x00007F730C12FD40 0x00020104 0x000000000001F3F8
+1STSEGMENT     0x00007F735C1064F0 0x00007F730C0F0FB0 0x00007F730C110948 0x00007F730C110948 0x00020104 0x000000000001F998
+1STSEGMENT     0x00007F735C106428 0x00007F730C0D11E8 0x00007F730C0F0FB0 0x00007F730C0F0FB0 0x00020104 0x000000000001FDC8
+1STSEGMENT     0x00007F735C106360 0x00007F730C0B53D0 0x00007F730C0D11E8 0x00007F730C0D11E8 0x00020104 0x000000000001BE18
+1STSEGMENT     0x00007F735C106298 0x00007F730C095500 0x00007F730C0B53D0 0x00007F730C0B53D0 0x00020104 0x000000000001FED0
+1STSEGMENT     0x00007F735C1061D0 0x00007F730C077BF0 0x00007F730C095500 0x00007F730C095500 0x00020104 0x000000000001D910
+1STSEGMENT     0x00007F735C106108 0x00007F730C059000 0x00007F730C077BF0 0x00007F730C077BF0 0x00020104 0x000000000001EBF0
+NULL
+1STSEGTOTAL    Total memory:                    68322968 (0x0000000004128698)
+1STSEGINUSE    Total memory in use:              3555400 (0x0000000000364048)
+1STSEGFREE     Total memory free:               64767568 (0x0000000003DC4650)
+NULL
+1STSEGTYPE     JIT Code Cache
+NULL           segment            start              alloc              end                type       size
+1STSEGMENT     0x00007F735C1413D8 0x00007F7334782000 0x00007F7334795320 0x00007F7344782000 0x00000068 0x0000000010000000
+NULL
+1STSEGTOTAL    Total memory:                   268435456 (0x0000000010000000)
+1STSEGINUSE    Total memory in use:                78624 (0x0000000000013320)
+1STSEGFREE     Total memory free:              268356832 (0x000000000FFECCE0)
+1STSEGLIMIT    Allocation limit:               268435456 (0x0000000010000000)
+NULL
+1STSEGTYPE     JIT Data Cache
+NULL           segment            start              alloc              end                type       size
+1STSEGMENT     0x00007F735C141868 0x00007F732EADD030 0x00007F732ECDD030 0x00007F732ECDD030 0x00000048 0x0000000000200000
+NULL
+1STSEGTOTAL    Total memory:                     2097152 (0x0000000000200000)
+1STSEGINUSE    Total memory in use:              2097152 (0x0000000000200000)
+1STSEGFREE     Total memory free:                      0 (0x0000000000000000)
+1STSEGLIMIT    Allocation limit:               402653184 (0x0000000018000000)
+NULL
+1STGCHTYPE     GC History
+NULL
+NULL           ------------------------------------------------------------------------
+0SECTION       LOCKS subcomponent dump routine
+NULL           ===============================
+NULL
+1LKPOOLINFO    Monitor pool info:
+2LKPOOLTOTAL     Current total number of monitors: 3
+NULL
+1LKMONPOOLDUMP Monitor Pool Dump (flat & inflated object-monitors):
+2LKMONINUSE      sys_mon_t:0x00007F73180034B8 infl_mon_t: 0x00007F7318003538:
+3LKMONOBJECT       java/lang/ref/ReferenceQueue@0x00000000F004F550: <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "Common-Cleaner" (J9VMThread:0x000000000013C500)
+NULL
+1LKREGMONDUMP  JVM System Monitor Dump (registered monitors):
+2LKREGMON          Thread global lock (0x00007F735C019328): <unowned>
+2LKREGMON          &(PPG_mem_mem32_subAllocHeapMem32.monitor) lock (0x00007F735C0193D8): <unowned>
+2LKREGMON          NLS hash table lock (0x00007F735C019488): <unowned>
+2LKREGMON          cgroup monitor lock (0x00007F735C019538): <unowned>
+2LKREGMON          portLibrary_omrsig_registerHandler_monitor lock (0x00007F735C0195E8): <unowned>
+2LKREGMON          portLibrary_omrsig_asynch_reporter_shutdown_monitor lock (0x00007F735C019698): <unowned>
+2LKREGMON          portLibrary_omrsig_async_monitor lock (0x00007F735C019748): <unowned>
+2LKREGMON          &(PHD_vendorMonitor) lock (0x00007F735C0197F8): <unowned>
+2LKREGMON          &(vm->systemPropertiesMutex) lock (0x00007F735C0198A8): <unowned>
+2LKREGMON          Hook Interface lock (0x00007F735C019958): <unowned>
+2LKREGMON          Hook Interface lock (0x00007F735C019A08): <unowned>
+2LKREGMON          OMR VM list mutex lock (0x00007F735C019AB8): <unowned>
+2LKREGMON          OMR VM thread list mutex lock (0x00007F735C019B68): <unowned>
+2LKREGMON          dump tokens mutex lock (0x00007F735C019C18): <unowned>
+2LKREGMON          VM hidden fields list lock (0x00007F735C019CC8): <unowned>
+2LKREGMON          MM_SublistPool lock (0x00007F735C019D78): <unowned>
+2LKREGMON          Hook Interface lock (0x00007F735C019E28): <unowned>
+2LKREGMON          Hook Interface lock (0x00007F735C019ED8): <unowned>
+2LKREGMON          GCExtensions::gcExclusiveAccessMutex lock (0x00007F735C019F88): <unowned>
+2LKREGMON          GCExtensions::_lightweightNonReentrantLockPoolMutex lock (0x00007F735C01A038): <unowned>
+2LKREGMON          gcCycleOn lock (0x00007F735C01A0E8): <unowned>
+2LKREGMON          Hook Interface lock (0x00007F735C01A198): <unowned>
+2LKREGMON          MM_ParallelDispatcher::workerThread lock (0x00007F735C01A248): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "GC Worker" (J9VMThread:0x0000000000158200)
+3LKWAITNOTIFY            "GC Worker" (J9VMThread:0x000000000015BF00)
+3LKWAITNOTIFY            "GC Worker" (J9VMThread:0x000000000015FB00)
+3LKWAITNOTIFY            "GC Worker" (J9VMThread:0x0000000000163800)
+3LKWAITNOTIFY            "GC Worker" (J9VMThread:0x0000000000167400)
+3LKWAITNOTIFY            "GC Worker" (J9VMThread:0x000000000016B000)
+3LKWAITNOTIFY            "GC Worker" (J9VMThread:0x000000000016ED00)
+2LKREGMON          MM_ParallelDispatcher::dispatcherControl lock (0x00007F735C01A2F8): <unowned>
+2LKREGMON          MM_ParallelDispatcher::synchronize lock (0x00007F735C01A3A8): <unowned>
+2LKREGMON          MM_WorkPackets::inputList lock (0x00007F735C01A458): <unowned>
+2LKREGMON          MM_WorkPackets::allocatingPackets lock (0x00007F735C01A508): <unowned>
+2LKREGMON          MM_WorkPacketOverflow::overflowList lock (0x00007F735C01A5B8): <unowned>
+2LKREGMON          SweepPoolState Monitor lock (0x00007F735C01A668): <unowned>
+2LKREGMON          Undead Segment List Monitor lock (0x00007F735C01A718): <unowned>
+2LKREGMON          Class Loader List Monitor lock (0x00007F735C01A7C8): <unowned>
+2LKREGMON          GC string table lock (0x00007F735C01A878): <unowned>
+2LKREGMON          GC string table lock (0x00007F735C01A928): <unowned>
+2LKREGMON          GC string table lock (0x00007F735C01A9D8): <unowned>
+2LKREGMON          GC string table lock (0x00007F735C01AA88): <unowned>
+2LKREGMON          GC string table lock (0x00007F735C01AB38): <unowned>
+2LKREGMON          GC string table lock (0x00007F735C01ABE8): <unowned>
+2LKREGMON          GC string table lock (0x00007F735C01AC98): <unowned>
+2LKREGMON          GC string table lock (0x00007F735C01AD48): <unowned>
+2LKREGMON          MM_GCExtensions::gcStats lock (0x00007F735C01ADF8): <unowned>
+2LKREGMON          Unsafe memory allocation tracking lock (0x00007F735C01AEA8): <unowned>
+2LKREGMON          JIT-PersistentAllocatorSmallBlockMonitor lock (0x00007F735C01AF58): <unowned>
+2LKREGMON          JIT-PersistentAllocatorLargeBlockMonitor lock (0x00007F735C01B008): <unowned>
+2LKREGMON          JIT-PersistentAllocatorSegmentMonitor lock (0x00007F735C01B0B8): <unowned>
+2LKREGMON          &vm->verboseStateMutex lock (0x00007F735C01B168): <unowned>
+2LKREGMON          VM thread list lock (0x00007F735C01B218): Flat locked by "[osthread]" (native thread ID:0x4B51E), entry count 1
+2LKREGMON          VM exclusive access lock (0x00007F735C01B2C8): <unowned>
+2LKREGMON          VM Runtime flags Mutex lock (0x00007F735C01B378): <unowned>
+2LKREGMON          VM Extended method block flags Mutex lock (0x00007F735C01B428): <unowned>
+2LKREGMON          Async event mutex lock (0x00007F735C01B4D8): <unowned>
+2LKREGMON          JIT/GC class unload mutex lock (0x00007F735C01B588): <unowned>
+2LKREGMON          VM bind native lock (0x00007F735C01B638): <unowned>
+2LKREGMON          JCL cache mutex lock (0x00007F735C01B6E8): <unowned>
+2LKREGMON          VM Statistics List Mutex lock (0x00007F735C01B798): <unowned>
+2LKREGMON          Field Index Hashtable Mutex lock (0x00007F735C01B848): <unowned>
+2LKREGMON          JNI critical region mutex lock (0x00007F735C01B8F8): <unowned>
+2LKREGMON          VM class loader modules lock (0x00007F735C01B9A8): <unowned>
+2LKREGMON          VM class loader blocks lock (0x00007F735C01BA58): <unowned>
+2LKREGMON          VM class table lock (0x00007F735C01BB08): <unowned>
+2LKREGMON          VM segment lock (0x00007F735C01BBB8): <unowned>
+2LKREGMON          VM JNI frame lock (0x00007F735C01BC68): <unowned>
+2LKREGMON          VM GC finalize main lock (0x00007F735C01BD18): <unowned>
+2LKREGMON          VM GC finalize run finalization lock (0x00007F735C01BDC8): <unowned>
+2LKREGMON          VM GC process reference lock (0x00007F735C01BE78): <unowned>
+2LKREGMON          VM AOT runtime init lock (0x00007F735C0FF428): <unowned>
+2LKREGMON          OSR global buffer lock lock (0x00007F735C0FF4D8): <unowned>
+2LKREGMON          JNI native library loading lock lock (0x00007F735C0FF588): <unowned>
+2LKREGMON          VM state notification mutex lock (0x00007F735C0FF638): <unowned>
+2LKREGMON          Wait mutex for constantDynamic during resolve lock (0x00007F735C0FF6E8): <unowned>
+2LKREGMON          Delayed locking operations mutex lock (0x00007F735C0FF798): <unowned>
+2LKREGMON          VM monitor table lock (0x00007F735C0FF848): Flat locked by "[osthread]" (native thread ID:0x4B51E), entry count 1
+2LKREGMON          VM mem segment list lock (0x00007F735C0FF8F8): <unowned>
+2LKREGMON          VM mem segment list lock (0x00007F735C0FF9A8): <unowned>
+2LKREGMON          FinalizeListManager lock (0x00007F735C0FFA58): <unowned>
+2LKREGMON          &(jvmtiData->mutex) lock (0x00007F735C0FFB08): <unowned>
+2LKREGMON          &(jvmtiData->redefineMutex) lock (0x00007F735C0FFBB8): <unowned>
+2LKREGMON          &(jvmtiData->compileEventMutex) lock (0x00007F735C0FFC68): <unowned>
+2LKREGMON          BCVD verifier lock (0x00007F735C0FFD18): <unowned>
+2LKREGMON          global mapMemoryBuffer mutex lock (0x00007F735C0FFDC8): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C0FFE78): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C0FFF28): <unowned>
+2LKREGMON          jvmriDumpThread lock (0x00007F735C0FFFD8): <unowned>
+2LKREGMON          J9VM Trace Lock lock (0x00007F735C100088): <unowned>
+2LKREGMON          Global Trace lock (0x00007F735C100138): <unowned>
+2LKREGMON          Global Record Subscribers lock (0x00007F735C1001E8): <unowned>
+2LKREGMON          Global Trace Thread lock (0x00007F735C100298): <unowned>
+2LKREGMON          Trace Trigger on tpid lock (0x00007F735C100348): <unowned>
+2LKREGMON          Trace Trigger on groups lock (0x00007F735C1003F8): <unowned>
+2LKREGMON          Global Trace Free Queue lock (0x00007F735C1004A8): <unowned>
+2LKREGMON          Trace Queue Alarm lock (0x00007F735C100558): <unowned>
+2LKREGMON          Trace Queue lock (0x00007F735C100608): <unowned>
+2LKREGMON          jvmriDumpThread lock (0x00007F735C1006B8): <unowned>
+2LKREGMON          JIT-MonitorTableMonitor lock (0x00007F735C100768): <unowned>
+2LKREGMON          JIT-ScratchMemoryPoolMonitor lock (0x00007F735C100818): <unowned>
+2LKREGMON          JIT-IProfilerPersistenceMonitor lock (0x00007F735C1008C8): <unowned>
+2LKREGMON          Hook Interface lock (0x00007F735C100978): <unowned>
+2LKREGMON          JIT thunk table lock (0x00007F735C100A28): <unowned>
+2LKREGMON          JIT-AssumptionTableMutex lock (0x00007F735C100AD8): <unowned>
+2LKREGMON          VM mem segment list lock (0x00007F735C100B88): <unowned>
+2LKREGMON          VM mem segment list lock (0x00007F735C100C38): <unowned>
+2LKREGMON          JIT-CompilationQueueMonitor lock (0x00007F735C100CE8): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "JIT Compilation Thread-001" (J9VMThread:0x0000000000022300)
+2LKREGMON          JIT-SchedulingMonitor lock (0x00007F735C100D98): <unowned>
+2LKREGMON          JIT-DLTmonitor lock (0x00007F735C100E48): <unowned>
+2LKREGMON          JIT-CheckpointRestoreMonitor lock (0x00007F735C100EF8): <unowned>
+2LKREGMON          JIT-IProfilerBufferArrivalMonitor lock (0x00007F735C100FA8): <unowned>
+2LKREGMON          JIT-GpuInitializationMonitor lock (0x00007F735C101058): <unowned>
+2LKREGMON          JIT-SequencingMonitor lock (0x00007F735C101108): <unowned>
+2LKREGMON          JIT-ClassesCachedAtServerMonitor lock (0x00007F735C1011B8): <unowned>
+2LKREGMON          JIT-ArtifactMonitor lock (0x00007F735C101268): <unowned>
+2LKREGMON          CodeCacheRepositoryMonitor lock (0x00007F735C101318): <unowned>
+2LKREGMON          JIT-CodeCacheListMutex lock (0x00007F735C1013C8): <unowned>
+2LKREGMON          CodeCacheUsageMonitor lock (0x00007F735C101478): <unowned>
+2LKREGMON          JIT-CodeCacheMonitor-?? lock (0x00007F735C101528): <unowned>
+2LKREGMON          JIT-DataCacheManagerMutex lock (0x00007F735C1015D8): <unowned>
+2LKREGMON          OptimizationPlanMonitor lock (0x00007F735C101688): <unowned>
+2LKREGMON          JIT-CompThreadMonitor-?? lock (0x00007F735C101738): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "JIT Compilation Thread-000 Suspended" (J9VMThread:0x000000000001E600)
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1017E8): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C101898): <unowned>
+2LKREGMON          JIT-CompThreadMonitor-?? lock (0x00007F735C101948): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1019F8): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C101AA8): <unowned>
+2LKREGMON          JIT-CompThreadMonitor-?? lock (0x00007F735C101B58): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "JIT Compilation Thread-002 Suspended" (J9VMThread:0x0000000000025F00)
+2LKREGMON          Thread public flags mutex lock (0x00007F735C101C08): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C101CB8): <unowned>
+2LKREGMON          JIT-CompThreadMonitor-?? lock (0x00007F735C101D68): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "JIT Compilation Thread-003 Suspended" (J9VMThread:0x0000000000029C00)
+2LKREGMON          Thread public flags mutex lock (0x00007F735C101E18): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C101EC8): <unowned>
+2LKREGMON          JIT-CompThreadMonitor-?? lock (0x00007F735C101F78): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "JIT Compilation Thread-004 Suspended" (J9VMThread:0x000000000002D800)
+2LKREGMON          Thread public flags mutex lock (0x00007F7318000B78): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F7318000C28): <unowned>
+2LKREGMON          JIT-CompThreadMonitor-?? lock (0x00007F7318000CD8): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "JIT Compilation Thread-005 Suspended" (J9VMThread:0x0000000000031500)
+2LKREGMON          Thread public flags mutex lock (0x00007F7318000D88): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F7318000E38): <unowned>
+2LKREGMON          JIT-CompThreadMonitor-?? lock (0x00007F7318000EE8): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "JIT Compilation Thread-006 Suspended" (J9VMThread:0x0000000000035100)
+2LKREGMON          Thread public flags mutex lock (0x00007F7318000F98): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F7318001048): <unowned>
+2LKREGMON          JIT-CompThreadMonitor-?? lock (0x00007F73180010F8): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "JIT Diagnostic Compilation Thread-007 Suspended" (J9VMThread:0x0000000000038E00)
+2LKREGMON          Thread public flags mutex lock (0x00007F73180011A8): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F7318001258): <unowned>
+2LKREGMON          JIT-LogMonitor lock (0x00007F7318001308): <unowned>
+2LKREGMON          JIT-InterpreterProfilingMonitor lock (0x00007F73180013B8): <unowned>
+2LKREGMON          ValueProfilingMutex lock (0x00007F7318001468): <unowned>
+2LKREGMON          InvokeExactJ2IThunkTable lock (0x00007F7318001518): <unowned>
+2LKREGMON          &(tempConfig->configMonitor) lock (0x00007F73180015C8): <unowned>
+2LKREGMON          &(tempConfig->jclCacheMutex) lock (0x00007F7318001678): <unowned>
+2LKREGMON          &_refreshMutex lock (0x00007F7318001728): <unowned>
+2LKREGMON          &_headerProtectMutex lock (0x00007F73180017D8): <unowned>
+2LKREGMON          &_runtimeFlagsProtectMutex lock (0x00007F7318001888): <unowned>
+2LKREGMON          Persistent shared classes lock mutex lock (0x00007F7318001938): <unowned>
+2LKREGMON          Persistent shared classes lock mutex lock (0x00007F73180019E8): <unowned>
+2LKREGMON          Persistent shared classes lock mutex lock (0x00007F7318001A98): <unowned>
+2LKREGMON          Persistent shared classes lock mutex lock (0x00007F7318001B48): <unowned>
+2LKREGMON          Persistent shared classes lock mutex lock (0x00007F7318001BF8): <unowned>
+2LKREGMON          &_htMutex lock (0x00007F7318001CA8): <unowned>
+2LKREGMON          &_htMutex lock (0x00007F7318001D58): <unowned>
+2LKREGMON          &_htMutex lock (0x00007F7318001E08): <unowned>
+2LKREGMON          &_identifiedMutex lock (0x00007F7318001EB8): <unowned>
+2LKREGMON          &_htMutex lock (0x00007F7318001F68): <unowned>
+2LKREGMON          &_htMutex lock (0x00007F7318002018): <unowned>
+2LKREGMON          &_htMutex lock (0x00007F73180020C8): <unowned>
+2LKREGMON          XshareclassesVerifyInternTableMon lock (0x00007F7318002178): <unowned>
+2LKREGMON          JIT sampling thread lock (0x00007F7318002228): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F73180022D8): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F7318002388): <unowned>
+2LKREGMON          JIT-iprofilerMonitor lock (0x00007F7318002438): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "IProfiler" (J9VMThread:0x0000000000040700)
+2LKREGMON          Thread public flags mutex lock (0x00007F73180024E8): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F7318002598): <unowned>
+2LKREGMON          flushProcessWriteBuffers lock (0x00007F7318002648): <unowned>
+2LKREGMON          management fields lock lock (0x00007F73180026F8): <unowned>
+2LKREGMON          &mgmt->notificationMonitor lock (0x00007F73180027A8): <unowned>
+2LKREGMON          &mgmt->dlparNotificationMonitor lock (0x00007F7318002858): <unowned>
+2LKREGMON          classPathEntries Mutex lock (0x00007F7318002908): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-0 lock (0x00007F73180029B8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-1 lock (0x00007F7318002A68): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-2 lock (0x00007F7318002B18): <unowned>
+2LKREGMON          countersMutex lock (0x00007F7318002BC8): <unowned>
+2LKREGMON          countersMutex lock (0x00007F7318002C78): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-3 lock (0x00007F7318002D28): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-4 lock (0x00007F7318002DD8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-5 lock (0x00007F7318002E88): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-6 lock (0x00007F7318002F38): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-7 lock (0x00007F7318002FE8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-8 lock (0x00007F7318003098): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-9 lock (0x00007F7318003148): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-10 lock (0x00007F73180031F8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-11 lock (0x00007F73180032A8): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F7318003358): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F7318003408): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-12 lock (0x00007F7318003568): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-13 lock (0x00007F7318003618): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-14 lock (0x00007F73180036C8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-15 lock (0x00007F735C1D5578): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-16 lock (0x00007F735C1D5628): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-17 lock (0x00007F735C1D56D8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-18 lock (0x00007F735C1D5788): <unowned>
+2LKREGMON          JIT-CodeCacheMonitor-?? lock (0x00007F735C1D5838): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-19 lock (0x00007F735C1D58E8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-20 lock (0x00007F735C1D5998): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-21 lock (0x00007F735C1D5A48): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-22 lock (0x00007F735C1D5AF8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-23 lock (0x00007F735C1D5BA8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-24 lock (0x00007F735C1D5C58): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-25 lock (0x00007F735C1D5D08): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-26 lock (0x00007F735C1D5DB8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-27 lock (0x00007F735C1D5E68): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-28 lock (0x00007F735C1D5F18): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-29 lock (0x00007F735C1D5FC8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-30 lock (0x00007F735C1D6078): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-31 lock (0x00007F735C1D6128): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D61D8): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D6288): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D6338): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D63E8): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D6498): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D6548): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D65F8): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D66A8): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D6758): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D6808): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D68B8): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D6968): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D6A18): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D6AC8): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D6B78): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D6C28): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-32 lock (0x00007F735C1D6CD8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-33 lock (0x00007F735C1D6D88): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-34 lock (0x00007F735C1D6E38): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-35 lock (0x00007F735C1D6EE8): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-36 lock (0x00007F735C1D6F98): <unowned>
+2LKREGMON          JIT-QueueSlotMonitor-37 lock (0x00007F735C1D7048): <unowned>
+2LKREGMON          JIT-CodeCacheMonitor-?? lock (0x00007F735C1D70F8): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D71A8): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D7258): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D7308): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D73B8): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D7468): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D7518): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D75C8): <unowned>
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D7678): <unowned>
+2LKREGMON          Thread public flags mutex lock (0x00007F735C1D7728): <unowned>
+3LKNOTIFYQ            Waiting to be notified:
+3LKWAITNOTIFY            "sample-worker" (J9VMThread:0x0000000000179600)
+2LKREGMON          &vmthread->threadNameMutex lock (0x00007F735C1D77D8): <unowned>
+NULL
+NULL           ------------------------------------------------------------------------
+0SECTION       THREADS subcomponent dump routine
+NULL           =================================
+NULL
+1XMPOOLINFO    JVM Thread pool info:
+2XMPOOLTOTAL       Current total number of pooled threads: 25
+2XMPOOLLIVE        Current total number of live threads: 25
+2XMPOOLDAEMON      Current total number of live daemon threads: 24
+NULL
+1XMTHDINFO     Thread Details
+NULL
+3XMTHREADINFO      Anonymous native thread
+3XMTHREADINFO1            (native thread ID:0x4B51E, native priority: 0x0, native policy:UNKNOWN)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157CC53 [libj9prt29.so+0x26c53])
+4XENATIVESTACK                (0x00007F736157DDAF [libj9prt29.so+0x27daf])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F7360057485 [libj9dmp29.so+0x1a485])
+4XENATIVESTACK                (0x00007F736005780D [libj9dmp29.so+0x1a80d])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F7360053BFB [libj9dmp29.so+0x16bfb])
+4XENATIVESTACK                (0x00007F736004EA1D [libj9dmp29.so+0x11a1d])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736004FF05 [libj9dmp29.so+0x12f05])
+4XENATIVESTACK                (0x00007F736005A14C [libj9dmp29.so+0x1d14c])
+4XENATIVESTACK                (0x00007F7360042192 [libj9dmp29.so+0x5192])
+4XENATIVESTACK                (0x00007F73600417D5 [libj9dmp29.so+0x47d5])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F7360044FC2 [libj9dmp29.so+0x7fc2])
+4XENATIVESTACK                (0x00007F736004514D [libj9dmp29.so+0x814d])
+4XENATIVESTACK                (0x00007F736005C965 [libj9dmp29.so+0x1f965])
+4XENATIVESTACK                (0x00007F734D7E7B10 [libjclse29.so+0x3db10])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734D7E7A74 [libjclse29.so+0x3da74])
+4XENATIVESTACK                (0x00007F736157FBCC [libj9prt29.so+0x29bcc])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "GC Worker" J9VMThread:0x000000000016B000, omrthread_t:0x00007F735C26C938, java/lang/Thread:0x00000000F00A31B8, state:R, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x12, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B530, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C87A000, to:0x00007F732C8BA000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.000551888 secs, current category="GC"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=4096 (0x1000)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DB19BED [libj9gc29.so+0x133bed])
+4XENATIVESTACK                (0x00007F734DB18C49 [libj9gc29.so+0x132c49])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DB1896F [libj9gc29.so+0x13296f])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "GC Worker" J9VMThread:0x0000000000167400, omrthread_t:0x00007F735C26C3C0, java/lang/Thread:0x00000000F00A21B8, state:R, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x11, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B52F, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C8BB000, to:0x00007F732C8FB000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.000417389 secs, current category="GC"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=4096 (0x1000)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DB19BED [libj9gc29.so+0x133bed])
+4XENATIVESTACK                (0x00007F734DB18C49 [libj9gc29.so+0x132c49])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DB1896F [libj9gc29.so+0x13296f])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "GC Worker" J9VMThread:0x000000000016ED00, omrthread_t:0x00007F735C26D670, java/lang/Thread:0x00000000F00A41B8, state:R, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x13, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B531, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C839000, to:0x00007F732C879000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.000518324 secs, current category="GC"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=4096 (0x1000)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DB19BED [libj9gc29.so+0x133bed])
+4XENATIVESTACK                (0x00007F734DB18C49 [libj9gc29.so+0x132c49])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DB1896F [libj9gc29.so+0x13296f])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "JIT Compilation Thread-006 Suspended" J9VMThread:0x0000000000035100, omrthread_t:0x00007F735C152940, java/lang/Thread:0x00000000F0090D98, state:R, prio=10
+3XMJAVALTHREAD            (java/lang/Thread getId:0x9, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B525, native priority:0xB, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F733407C000, to:0x00007F733417C000, size:0x100000)
+3XMCPUTIME               CPU usage total: 0.000516688 secs, current category="JIT"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DE1DF7B [libj9jit29.so+0x162f7b])
+4XENATIVESTACK                (0x00007F734DE31AF8 [libj9jit29.so+0x176af8])
+4XENATIVESTACK                (0x00007F734DE31B92 [libj9jit29.so+0x176b92])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DE31F5B [libj9jit29.so+0x176f5b])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "JIT Diagnostic Compilation Thread-007 Suspended" J9VMThread:0x0000000000038E00, omrthread_t:0x00007F735C152EB8, java/lang/Thread:0x00000000F0090FD8, state:R, prio=10
+3XMJAVALTHREAD            (java/lang/Thread getId:0xA, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B526, native priority:0xB, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732EF00000, to:0x00007F732F000000, size:0x100000)
+3XMCPUTIME               CPU usage total: 0.000381096 secs, current category="JIT"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DE1DF7B [libj9jit29.so+0x162f7b])
+4XENATIVESTACK                (0x00007F734DE31AF8 [libj9jit29.so+0x176af8])
+4XENATIVESTACK                (0x00007F734DE31B92 [libj9jit29.so+0x176b92])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DE31F5B [libj9jit29.so+0x176f5b])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "JIT Compilation Thread-001" J9VMThread:0x0000000000022300, omrthread_t:0x00007F735C14EF28, java/lang/Thread:0x00000000F0090258, state:R, prio=10
+3XMJAVALTHREAD            (java/lang/Thread getId:0x4, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B520, native priority:0xB, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F7334581000, to:0x00007F7334681000, size:0x100000)
+3XMCPUTIME               CPU usage total: 0.119700612 secs, current category="JIT"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DE1DE37 [libj9jit29.so+0x162e37])
+4XENATIVESTACK                (0x00007F734DE31B08 [libj9jit29.so+0x176b08])
+4XENATIVESTACK                (0x00007F734DE31B92 [libj9jit29.so+0x176b92])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DE31F5B [libj9jit29.so+0x176f5b])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "Attach API wait loop" J9VMThread:0x00000000001BF500, omrthread_t:0x00007F72DC010048, java/lang/Thread:0x00000000F00B45E8, state:R, prio=10
+3XMJAVALTHREAD            (java/lang/Thread getId:0x17, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B534, native priority:0xA, native policy:UNKNOWN, vmstate:R, vm thread flags:0x000000a1)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C3DE000, to:0x00007F732C41E000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.000558529 secs, current category="System-JVM"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           Java callstack:
+4XESTACKTRACE                at openj9/internal/tools/attach/target/IPC.waitSemaphore(Native Method)
+4XESTACKTRACE                at openj9/internal/tools/attach/target/CommonDirectory.waitSemaphore(CommonDirectory.java:264)
+4XESTACKTRACE                at openj9/internal/tools/attach/target/WaitLoop.waitForNotification(WaitLoop.java:66)
+4XESTACKTRACE                at openj9/internal/tools/attach/target/WaitLoop.run(WaitLoop.java:157)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               semop+0xb (0x00007F7360B686CB [libc.so.6+0x1006cb])
+4XENATIVESTACK                (0x00007F7361571837 [libj9prt29.so+0x1b837])
+4XENATIVESTACK                (0x00007F736156AD28 [libj9prt29.so+0x14d28])
+4XENATIVESTACK               Java_openj9_internal_tools_attach_target_IPC_waitSemaphore+0x63 (0x00007F734D7BCEF3 [libjclse29.so+0x12ef3])
+4XENATIVESTACK                (0x00007F735BD8636A [libj9vm29.so+0x21036a])
+4XENATIVESTACK                (0x00007F735BD85501 [libj9vm29.so+0x20f501])
+4XENATIVESTACK                (0x00007F735BC1FF09 [libj9vm29.so+0xa9f09])
+4XENATIVESTACK                (0x00007F735BC105CA [libj9vm29.so+0x9a5ca])
+4XENATIVESTACK                (0x00007F735BD13F52 [libj9vm29.so+0x19df52])
+NULL
+3XMTHREADINFO      "JIT Compilation Thread-005 Suspended" J9VMThread:0x0000000000031500, omrthread_t:0x00007F735C151988, java/lang/Thread:0x00000000F0090B30, state:R, prio=10
+3XMJAVALTHREAD            (java/lang/Thread getId:0x8, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B524, native priority:0xB, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F733417D000, to:0x00007F733427D000, size:0x100000)
+3XMCPUTIME               CPU usage total: 0.000366691 secs, current category="JIT"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DE1DF7B [libj9jit29.so+0x162f7b])
+4XENATIVESTACK                (0x00007F734DE31AF8 [libj9jit29.so+0x176af8])
+4XENATIVESTACK                (0x00007F734DE31B92 [libj9jit29.so+0x176b92])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DE31F5B [libj9jit29.so+0x176f5b])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "GC Worker" J9VMThread:0x0000000000163800, omrthread_t:0x00007F735C26B688, java/lang/Thread:0x00000000F00A11B8, state:R, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x10, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B52E, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C8FC000, to:0x00007F732C93C000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.000468076 secs, current category="GC"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=4096 (0x1000)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DB19BED [libj9gc29.so+0x133bed])
+4XENATIVESTACK                (0x00007F734DB18C49 [libj9gc29.so+0x132c49])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DB1896F [libj9gc29.so+0x13296f])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "GC Worker" J9VMThread:0x000000000015BF00, omrthread_t:0x00007F735C26A3D8, java/lang/Thread:0x00000000F009F1B8, state:R, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0xE, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B52C, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C97E000, to:0x00007F732C9BE000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.000476874 secs, current category="GC"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=4096 (0x1000)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DB19BED [libj9gc29.so+0x133bed])
+4XENATIVESTACK                (0x00007F734DB18C49 [libj9gc29.so+0x132c49])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DB1896F [libj9gc29.so+0x13296f])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      Anonymous native thread
+3XMTHREADINFO1            (native thread ID:0x4B52A, native priority: 0x0, native policy:UNKNOWN)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DA13D77 [libj9gc29.so+0x2dd77])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "GC Worker" J9VMThread:0x0000000000158200, omrthread_t:0x00007F735C269E60, java/lang/Thread:0x00000000F009E1B8, state:R, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0xD, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B52B, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C9BF000, to:0x00007F732C9FF000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.000514456 secs, current category="GC"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=4096 (0x1000)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DB19BED [libj9gc29.so+0x133bed])
+4XENATIVESTACK                (0x00007F734DB18C49 [libj9gc29.so+0x132c49])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DB1896F [libj9gc29.so+0x13296f])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "sample-worker" J9VMThread:0x0000000000179600, omrthread_t:0x00007F735C28FE40, java/lang/Thread:0x00000000F00DA3E8, state:R, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x1B, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B538, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C31B000, to:0x00007F732C35B000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.007859946 secs, current category="Application"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=4096 (0x1000)
+3XMTHREADINFO3           Java callstack:
+4XESTACKTRACE                at java/lang/Thread.sleepImpl(Native Method)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:991)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:974)
+4XESTACKTRACE                at SampleApp.lambda$main$1(SampleApp.java:24)
+4XESTACKTRACE                at SampleApp$$Lambda$2/0x0000000000000000.run(Bytecode PC:4)
+4XESTACKTRACE                at java/util/concurrent/Executors$RunnableAdapter.call(Executors.java:515)
+4XESTACKTRACE                at java/util/concurrent/FutureTask.run(FutureTask.java:264)
+4XESTACKTRACE                at java/util/concurrent/ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+4XESTACKTRACE                at java/util/concurrent/ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+4XESTACKTRACE                at java/lang/Thread.run(Thread.java:839)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F735BBFDFF4 [libj9vm29.so+0x87ff4])
+4XENATIVESTACK                (0x00007F735BBFDF29 [libj9vm29.so+0x87f29])
+4XENATIVESTACK                (0x00007F735BBF9E01 [libj9vm29.so+0x83e01])
+4XENATIVESTACK                (0x00007F735BC1B247 [libj9vm29.so+0xa5247])
+4XENATIVESTACK                (0x00007F735BC105CA [libj9vm29.so+0x9a5ca])
+4XENATIVESTACK                (0x00007F735BD13F52 [libj9vm29.so+0x19df52])
+NULL
+3XMTHREADINFO      "Common-Cleaner" J9VMThread:0x000000000013C500, omrthread_t:0x00007F735C1B2850, java/lang/Thread:0x00000000F004FCA0, state:CW, prio=8
+3XMJAVALTHREAD            (java/lang/Thread getId:0x2, isDaemon:true)
+3XMJAVALTHRCCL            No Java context classloader associated with this thread
+3XMTHREADINFO1            (native thread ID:0x4B529, native priority:0x8, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00080181)
+3XMTHREADINFO2            (native stack address range from:0x00007F732EA41000, to:0x00007F732EA81000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.000454672 secs, current category="Application"
+3XMTHREADBLOCK     Waiting on: java/lang/ref/ReferenceQueue@0x00000000F004F550 Owned by: <unowned>
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           Java callstack:
+4XESTACKTRACE                at java/lang/Object.waitImpl(Native Method)
+4XESTACKTRACE                at java/lang/Object.wait(Object.java:251)
+4XESTACKTRACE                at java/lang/Object.wait(Object.java:219)
+4XESTACKTRACE                at java/lang/ref/ReferenceQueue.remove(ReferenceQueue.java:137)
+4XESTACKTRACE                at jdk/internal/ref/CleanerImpl.run(CleanerImpl.java:148)
+4XESTACKTRACE                at java/lang/Thread.run(Thread.java:839)
+4XESTACKTRACE                at jdk/internal/misc/InnocuousThread.run(InnocuousThread.java:161)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_timedwait+0x295 (0x00007F73610506E5 [libpthread.so.0+0xe6e5])
+4XENATIVESTACK                (0x00007F7361545024 [libj9thr29.so+0x8024])
+4XENATIVESTACK                (0x00007F735BBF9968 [libj9vm29.so+0x83968])
+4XENATIVESTACK                (0x00007F735BBF9BFD [libj9vm29.so+0x83bfd])
+4XENATIVESTACK                (0x00007F735BC1A998 [libj9vm29.so+0xa4998])
+4XENATIVESTACK                (0x00007F735BC105CA [libj9vm29.so+0x9a5ca])
+4XENATIVESTACK                (0x00007F735BD13F52 [libj9vm29.so+0x19df52])
+NULL
+3XMTHREADINFO      "sample-worker" J9VMThread:0x0000000000177E00, omrthread_t:0x00007F735C288260, java/lang/Thread:0x00000000F00D9E48, state:CW, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x19, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B536, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000481)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C39D000, to:0x00007F732C3DD000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.008957141 secs, current category="Application"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=4096 (0x1000)
+3XMTHREADINFO3           Java callstack:
+4XESTACKTRACE                at java/lang/Thread.sleepImpl(Native Method)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:991)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:974)
+4XESTACKTRACE                at SampleApp.lambda$main$1(SampleApp.java:24)
+4XESTACKTRACE                at SampleApp$$Lambda$2/0x0000000000000000.run(Bytecode PC:4)
+4XESTACKTRACE                at java/util/concurrent/Executors$RunnableAdapter.call(Executors.java:515)
+4XESTACKTRACE                at java/util/concurrent/FutureTask.run(FutureTask.java:264)
+4XESTACKTRACE                at java/util/concurrent/ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+4XESTACKTRACE                at java/util/concurrent/ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+4XESTACKTRACE                at java/lang/Thread.run(Thread.java:839)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_timedwait+0x295 (0x00007F73610506E5 [libpthread.so.0+0xe6e5])
+4XENATIVESTACK               omrthread_sleep_interruptable+0x111 (0x00007F73615464F1 [libj9thr29.so+0x94f1])
+4XENATIVESTACK                (0x00007F735BBF98EC [libj9vm29.so+0x838ec])
+4XENATIVESTACK                (0x00007F735BBF9DF1 [libj9vm29.so+0x83df1])
+4XENATIVESTACK                (0x00007F735BC1B247 [libj9vm29.so+0xa5247])
+4XENATIVESTACK                (0x00007F735BC105CA [libj9vm29.so+0x9a5ca])
+4XENATIVESTACK                (0x00007F735BD13F52 [libj9vm29.so+0x19df52])
+NULL
+3XMTHREADINFO      "sample-worker" J9VMThread:0x000000000017AA00, omrthread_t:0x00007F735C26DBE8, java/lang/Thread:0x00000000F00D9468, state:CW, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x18, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B535, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000481)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C7F8000, to:0x00007F732C838000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.009267265 secs, current category="Application"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=12776 (0x31E8)
+3XMTHREADINFO3           Java callstack:
+4XESTACKTRACE                at java/lang/Thread.sleepImpl(Native Method)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:991)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:974)
+4XESTACKTRACE                at SampleApp.lambda$main$1(SampleApp.java:24)
+4XESTACKTRACE                at SampleApp$$Lambda$2/0x0000000000000000.run(Bytecode PC:4)
+4XESTACKTRACE                at java/util/concurrent/Executors$RunnableAdapter.call(Executors.java:515)
+4XESTACKTRACE                at java/util/concurrent/FutureTask.run(FutureTask.java:264)
+4XESTACKTRACE                at java/util/concurrent/ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+4XESTACKTRACE                at java/util/concurrent/ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+4XESTACKTRACE                at java/lang/Thread.run(Thread.java:839)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_timedwait+0x295 (0x00007F73610506E5 [libpthread.so.0+0xe6e5])
+4XENATIVESTACK               omrthread_sleep_interruptable+0x111 (0x00007F73615464F1 [libj9thr29.so+0x94f1])
+4XENATIVESTACK                (0x00007F735BBF98EC [libj9vm29.so+0x838ec])
+4XENATIVESTACK                (0x00007F735BBF9DF1 [libj9vm29.so+0x83df1])
+4XENATIVESTACK                (0x00007F735BC1B247 [libj9vm29.so+0xa5247])
+4XENATIVESTACK                (0x00007F735BC105CA [libj9vm29.so+0x9a5ca])
+4XENATIVESTACK                (0x00007F735BD13F52 [libj9vm29.so+0x19df52])
+NULL
+3XMTHREADINFO      "GC Worker" J9VMThread:0x000000000015FB00, omrthread_t:0x00007F735C26B110, java/lang/Thread:0x00000000F00A01B8, state:R, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0xF, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B52D, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C93D000, to:0x00007F732C97D000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.000357973 secs, current category="GC"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=4096 (0x1000)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DB19BED [libj9gc29.so+0x133bed])
+4XENATIVESTACK                (0x00007F734DB18C49 [libj9gc29.so+0x132c49])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DB1896F [libj9gc29.so+0x13296f])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "main" J9VMThread:0x000000000001AA00, omrthread_t:0x00007F735C01C010, java/lang/Thread:0x00000000F0005E00, state:CW, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x1, isDaemon:false)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B51C, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000481)
+3XMTHREADINFO2            (native stack address range from:0x00007F736162E000, to:0x00007F736166F000, size:0x41000)
+3XMCPUTIME               CPU usage total: 0.184954992 secs, current category="Application"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=827168 (0xC9F20)
+3XMTHREADINFO3           Java callstack:
+4XESTACKTRACE                at java/lang/Thread.sleepImpl(Native Method)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:991)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:974)
+4XESTACKTRACE                at SampleApp.main(SampleApp.java:29)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_timedwait+0x295 (0x00007F73610506E5 [libpthread.so.0+0xe6e5])
+4XENATIVESTACK               omrthread_sleep_interruptable+0x111 (0x00007F73615464F1 [libj9thr29.so+0x94f1])
+4XENATIVESTACK                (0x00007F735BBF98EC [libj9vm29.so+0x838ec])
+4XENATIVESTACK                (0x00007F735BBF9DF1 [libj9vm29.so+0x83df1])
+4XENATIVESTACK                (0x00007F735BC1B247 [libj9vm29.so+0xa5247])
+4XENATIVESTACK                (0x00007F735BC105CA [libj9vm29.so+0x9a5ca])
+4XENATIVESTACK                (0x00007F735BD13F52 [libj9vm29.so+0x19df52])
+NULL
+3XMTHREADINFO      Anonymous native thread
+3XMTHREADINFO1            (native thread ID:0x4B518, native priority: 0x0, native policy:UNKNOWN)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157C531 [libj9prt29.so+0x26531])
+4XENATIVESTACK                (0x00007F736157BCE3 [libj9prt29.so+0x25ce3])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK                (0x00007F736104B6BB [libpthread.so.0+0x96bb])
+4XENATIVESTACK                (0x00007F736169087A [libjli.so+0xa87a])
+4XENATIVESTACK                (0x00007F736168CF2D [libjli.so+0x6f2d])
+4XENATIVESTACK               JLI_Launch+0x1604 (0x00007F736168E724 [libjli.so+0x8724])
+4XENATIVESTACK                (0x0000562F4B8911FD [java+0x11fd])
+4XENATIVESTACK               __libc_start_main+0xe5 (0x00007F7360A8B5C5 [libc.so.6+0x235c5])
+4XENATIVESTACK                (0x0000562F4B891295 [java+0x1295])
+NULL
+3XMTHREADINFO      "Attach API update file access time" J9VMThread:0x00000000001BB800, omrthread_t:0x00007F72DC00FAD0, java/lang/Thread:0x00000000F00B4378, state:CW, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x16, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B533, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000481)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C41F000, to:0x00007F732C45F000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.000429647 secs, current category="System-JVM"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           Java callstack:
+4XESTACKTRACE                at java/lang/Thread.sleepImpl(Native Method)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:991)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:974)
+4XESTACKTRACE                at openj9/internal/tools/attach/target/AttachHandler$1.run(AttachHandler.java:348)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_timedwait+0x295 (0x00007F73610506E5 [libpthread.so.0+0xe6e5])
+4XENATIVESTACK               omrthread_sleep_interruptable+0x111 (0x00007F73615464F1 [libj9thr29.so+0x94f1])
+4XENATIVESTACK                (0x00007F735BBF98EC [libj9vm29.so+0x838ec])
+4XENATIVESTACK                (0x00007F735BBF9DF1 [libj9vm29.so+0x83df1])
+4XENATIVESTACK                (0x00007F735BC1B247 [libj9vm29.so+0xa5247])
+4XENATIVESTACK                (0x00007F735BC105CA [libj9vm29.so+0x9a5ca])
+4XENATIVESTACK                (0x00007F735BD13F52 [libj9vm29.so+0x19df52])
+NULL
+3XMTHREADINFO      "JIT Compilation Thread-002 Suspended" J9VMThread:0x0000000000025F00, omrthread_t:0x00007F735C14FEE0, java/lang/Thread:0x00000000F0090488, state:R, prio=10
+3XMJAVALTHREAD            (java/lang/Thread getId:0x5, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B521, native priority:0xB, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F7334480000, to:0x00007F7334580000, size:0x100000)
+3XMCPUTIME               CPU usage total: 0.070373159 secs, current category="JIT"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DE1DF7B [libj9jit29.so+0x162f7b])
+4XENATIVESTACK                (0x00007F734DE31AF8 [libj9jit29.so+0x176af8])
+4XENATIVESTACK                (0x00007F734DE31B92 [libj9jit29.so+0x176b92])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DE31F5B [libj9jit29.so+0x176f5b])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "JIT Compilation Thread-004 Suspended" J9VMThread:0x000000000002D800, omrthread_t:0x00007F735C151410, java/lang/Thread:0x00000000F00908F8, state:R, prio=10
+3XMJAVALTHREAD            (java/lang/Thread getId:0x7, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B523, native priority:0xB, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F733427E000, to:0x00007F733437E000, size:0x100000)
+3XMCPUTIME               CPU usage total: 0.000560692 secs, current category="JIT"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DE1DF7B [libj9jit29.so+0x162f7b])
+4XENATIVESTACK                (0x00007F734DE31AF8 [libj9jit29.so+0x176af8])
+4XENATIVESTACK                (0x00007F734DE31B92 [libj9jit29.so+0x176b92])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DE31F5B [libj9jit29.so+0x176f5b])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "JIT Compilation Thread-003 Suspended" J9VMThread:0x0000000000029C00, omrthread_t:0x00007F735C150458, java/lang/Thread:0x00000000F00906C0, state:R, prio=10
+3XMJAVALTHREAD            (java/lang/Thread getId:0x6, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B522, native priority:0xB, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F733437F000, to:0x00007F733447F000, size:0x100000)
+3XMCPUTIME               CPU usage total: 0.000530903 secs, current category="JIT"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DE1DF7B [libj9jit29.so+0x162f7b])
+4XENATIVESTACK                (0x00007F734DE31AF8 [libj9jit29.so+0x176af8])
+4XENATIVESTACK                (0x00007F734DE31B92 [libj9jit29.so+0x176b92])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DE31F5B [libj9jit29.so+0x176f5b])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "IProfiler" J9VMThread:0x0000000000040700, omrthread_t:0x00007F735C18ADC8, java/lang/Thread:0x00000000F0091630, state:R, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0xC, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B528, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732ED15000, to:0x00007F732ED35000, size:0x20000)
+3XMCPUTIME               CPU usage total: 0.061862760 secs, current category="JIT"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734E159E86 [libj9jit29.so+0x49ee86])
+4XENATIVESTACK                (0x00007F734E159FE7 [libj9jit29.so+0x49efe7])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "sample-worker" J9VMThread:0x0000000000178A00, omrthread_t:0x00007F735C2887D8, java/lang/Thread:0x00000000F00DA100, state:CW, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x1A, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B537, native priority:0x5, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000481)
+3XMTHREADINFO2            (native stack address range from:0x00007F732C35C000, to:0x00007F732C39C000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.008514090 secs, current category="Application"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=4096 (0x1000)
+3XMTHREADINFO3           Java callstack:
+4XESTACKTRACE                at java/lang/Thread.sleepImpl(Native Method)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:991)
+4XESTACKTRACE                at java/lang/Thread.sleep(Thread.java:974)
+4XESTACKTRACE                at SampleApp.lambda$main$1(SampleApp.java:24)
+4XESTACKTRACE                at SampleApp$$Lambda$2/0x0000000000000000.run(Bytecode PC:4)
+4XESTACKTRACE                at java/util/concurrent/Executors$RunnableAdapter.call(Executors.java:515)
+4XESTACKTRACE                at java/util/concurrent/FutureTask.run(FutureTask.java:264)
+4XESTACKTRACE                at java/util/concurrent/ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+4XESTACKTRACE                at java/util/concurrent/ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+4XESTACKTRACE                at java/lang/Thread.run(Thread.java:839)
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_timedwait+0x295 (0x00007F73610506E5 [libpthread.so.0+0xe6e5])
+4XENATIVESTACK               omrthread_sleep_interruptable+0x111 (0x00007F73615464F1 [libj9thr29.so+0x94f1])
+4XENATIVESTACK                (0x00007F735BBF98EC [libj9vm29.so+0x838ec])
+4XENATIVESTACK                (0x00007F735BBF9DF1 [libj9vm29.so+0x83df1])
+4XENATIVESTACK                (0x00007F735BC1B247 [libj9vm29.so+0xa5247])
+4XENATIVESTACK                (0x00007F735BC105CA [libj9vm29.so+0x9a5ca])
+4XENATIVESTACK                (0x00007F735BD13F52 [libj9vm29.so+0x19df52])
+NULL
+3XMTHREADINFO      "JIT-SamplerThread" J9VMThread:0x000000000003CA00, omrthread_t:0x00007F735C18A850, java/lang/Thread:0x00000000F0091200, state:R, prio=10
+3XMJAVALTHREAD            (java/lang/Thread getId:0xB, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B527, native priority:0xB, native policy:UNKNOWN, vmstate:R, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F732ED36000, to:0x00007F732ED76000, size:0x40000)
+3XMCPUTIME               CPU usage total: 0.011445347 secs, current category="JIT"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F736154386F [libj9thr29.so+0x686f])
+4XENATIVESTACK                (0x00007F734DE41D1F [libj9jit29.so+0x186d1f])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+3XMTHREADINFO      "JIT Compilation Thread-000 Suspended" J9VMThread:0x000000000001E600, omrthread_t:0x00007F735C14E9B0, java/lang/Thread:0x00000000F0090028, state:R, prio=10
+3XMJAVALTHREAD            (java/lang/Thread getId:0x3, isDaemon:true)
+3XMJAVALTHRCCL            jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3XMTHREADINFO1            (native thread ID:0x4B51F, native priority:0xB, native policy:UNKNOWN, vmstate:CW, vm thread flags:0x00000081)
+3XMTHREADINFO2            (native stack address range from:0x00007F7334682000, to:0x00007F7334782000, size:0x100000)
+3XMCPUTIME               CPU usage total: 0.122416748 secs, current category="JIT"
+3XMHEAPALLOC             Heap bytes allocated since last GC cycle=0 (0x0)
+3XMTHREADINFO3           No Java callstack associated with this thread
+3XMTHREADINFO3           Native callstack:
+4XENATIVESTACK                (0x00007F736157BE02 [libj9prt29.so+0x25e02])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157C2DE [libj9prt29.so+0x262de])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F736157BC87 [libj9prt29.so+0x25c87])
+4XENATIVESTACK                (0x00007F736157D1DC [libj9prt29.so+0x271dc])
+4XENATIVESTACK                (0x00007F7361054990 [libpthread.so.0+0x12990])
+4XENATIVESTACK               pthread_cond_wait+0x15f (0x00007F736105036F [libpthread.so.0+0xe36f])
+4XENATIVESTACK                (0x00007F7361544CD5 [libj9thr29.so+0x7cd5])
+4XENATIVESTACK                (0x00007F734DE1DF7B [libj9jit29.so+0x162f7b])
+4XENATIVESTACK                (0x00007F734DE31AF8 [libj9jit29.so+0x176af8])
+4XENATIVESTACK                (0x00007F734DE31B92 [libj9jit29.so+0x176b92])
+4XENATIVESTACK                (0x00007F73615803B9 [libj9prt29.so+0x2a3b9])
+4XENATIVESTACK                (0x00007F734DE31F5B [libj9jit29.so+0x176f5b])
+4XENATIVESTACK                (0x00007F73615483A3 [libj9thr29.so+0xb3a3])
+4XENATIVESTACK                (0x00007F736104A1CA [libpthread.so.0+0x81ca])
+4XENATIVESTACK               clone+0x43 (0x00007F7360B667D3 [libc.so.6+0xfe7d3])
+NULL
+1XMTHDSUMMARY  Threads CPU Usage Summary
+NULL           =========================
+NULL
+1XMTHDCATINFO  Warning: to get more accurate CPU times for the GC, the option -XX:-ReduceCPUMonitorOverhead can be used. See the user guide for more information.
+NULL
+1XMTHDCATEGORY All JVM attached threads: 0.638175000 secs
+1XMTHDCATEGORY |
+2XMTHDCATEGORY +--System-JVM: 0.578059000 secs
+2XMTHDCATEGORY |  |
+3XMTHDCATEGORY |  +--GC: 0.003722000 secs
+2XMTHDCATEGORY |  |
+3XMTHDCATEGORY |  +--JIT: 0.388312000 secs
+1XMTHDCATEGORY |
+2XMTHDCATEGORY +--Application: 0.060116000 secs
+NULL
+NULL           ------------------------------------------------------------------------
+0SECTION       HOOK subcomponent dump routine
+NULL           ==============================
+1NOTE          This data is reset after each javacore file is written
+NULL           ------------------------------------------------------------------------
+1HKINTERFACE   MM_OMRHookInterface
+NULL           ------------------------------------------------------------------------
+1HKINTERFACE   MM_PrivateHookInterface
+NULL           ------------------------------------------------------------------------
+1HKINTERFACE   MM_HookInterface
+NULL           ------------------------------------------------------------------------
+1HKINTERFACE   J9VMHookInterface
+NULL           ------------------------------------------------------------------------
+2HKEVENTID     1
+3HKCALLCOUNT     25
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/rastrace/trcengine.c:425
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.175
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/rastrace/trcengine.c:425
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.071
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     2
+3HKCALLCOUNT     3
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/rastrace/trcengine.c:419
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.147
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jvmti/jvmtiHook.c:1847
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.147
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     4
+3HKCALLCOUNT     30
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jcl/common/mgmtinit.c:178
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.175
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/control/HookedByTheJit.cpp:7218
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.112
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     5
+3HKCALLCOUNT     3
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jcl/common/mgmtinit.c:182
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.162
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/vm/profilingbc.c:118
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.162
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     6
+3HKCALLCOUNT     26
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/control/HookedByTheJit.cpp:7222
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.175
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/control/HookedByTheJit.cpp:7222
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.112
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     7
+3HKCALLCOUNT     2
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/control/HookedByTheJit.cpp:7219
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.161
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/rastrace/trcengine.c:431
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.161
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     17
+3HKCALLCOUNT     2
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/sunvmi/sunvmi.c:1332
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.081
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jvmti/jvmtiHook.c:1827
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.081
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     24
+3HKCALLCOUNT     2
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/vm/vmhook.c:70
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.079
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/runtime/codertinit.cpp:247
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.079
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     35
+3HKCALLCOUNT     10316
+3HKTOTALTIME     0us
+NULL
+2HKEVENTID     38
+3HKCALLCOUNT     1
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jvmti/jvmtiHook.c:1851
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.147
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jvmti/jvmtiHook.c:1851
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.147
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     50
+3HKCALLCOUNT     6463
+3HKTOTALTIME     0us
+NULL
+2HKEVENTID     51
+3HKCALLCOUNT     524
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/control/HookedByTheJit.cpp:7183
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.176
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/control/HookedByTheJit.cpp:7183
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.080
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     52
+3HKCALLCOUNT     524
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/control/HookedByTheJit.cpp:7184
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.176
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/control/HookedByTheJit.cpp:7184
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.080
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     56
+3HKCALLCOUNT     631
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/shared_common/shrinit.cpp:3546
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.176
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/shared_common/shrinit.cpp:3546
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.079
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     58
+3HKCALLCOUNT     2115
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jcl/common/mgmtinit.c:133
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.176
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/gc_glue_java/ObjectModel.cpp:52
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.080
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     63
+3HKCALLCOUNT     37
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/control/HookedByTheJit.cpp:7260
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.149
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/compiler/control/HookedByTheJit.cpp:7260
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.081
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     64
+3HKCALLCOUNT     1
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/sunvmi/sunvmi.c:1327
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.088
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/sunvmi/sunvmi.c:1327
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.088
+4HKDURATION        Duration: 0us
+NULL
+1HKINTERFACE   J9VMZipCachePoolHookInterface
+NULL           ------------------------------------------------------------------------
+1HKINTERFACE   J9JITHookInterface
+NULL           ------------------------------------------------------------------------
+2HKEVENTID     3
+3HKCALLCOUNT     109
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jcl/common/mgmtinit.c:193
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:37.094
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jcl/common/mgmtinit.c:193
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.087
+4HKDURATION        Duration: 0us
+NULL
+2HKEVENTID     4
+3HKCALLCOUNT     109
+3HKTOTALTIME     0us
+3HKLAST          Last Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jcl/common/mgmtinit.c:196
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:37.098
+4HKDURATION        Duration: 0us
+3HKLONGST        Longest Callback
+4HKCALLSITE        /home/jenkins/workspace/build-scripts/jobs/jdk11u/jdk11u-linux-x64-openj9-IBM/workspace/build/src/openj9/runtime/jcl/common/mgmtinit.c:196
+4HKSTARTTIME       Start Time: 2026-12-16T11:50:36.088
+4HKDURATION        Duration: 0us
+NULL
+NULL           ------------------------------------------------------------------------
+0SECTION       SHARED CLASSES subcomponent dump routine
+NULL           ========================================
+NULL
+1SCLTEXTCRTW       Cache Created With
+NULL               ------------------
+NULL
+2SCLTEXTXNL            -Xnolinenumbers       = false
+2SCLTEXTBCI            BCI Enabled           = true
+2SCLTEXTBCI            Restrict Classpaths   = false
+NULL
+1SCLTEXTCSUM       Cache Summary
+NULL               ------------------
+NULL
+2SCLTEXTNLC            No line number content                    = false
+2SCLTEXTLNC            Line number content                       = true
+NULL
+2SCLTEXTRCS            ROMClass start address                    = 0x00007F730C059000
+2SCLTEXTRCE            ROMClass end address                      = 0x00007F730C25B3C8
+2SCLTEXTMSA            Metadata start address                    = 0x00007F730FACA384
+2SCLTEXTCEA            Cache end address                         = 0x00007F7310000000
+2SCLTEXTRTF            Runtime flags                             = 0x80102001ECA4229B
+2SCLTEXTCGN            Cache generation                          = 43
+NULL
+2SCLTEXTCSZ            Cache size                                = 67108256
+2SCLTEXTSMB            Softmx bytes                              = 67108256
+2SCLTEXTFRB            Free bytes                                = 59174844
+2SCLTEXTARB            Reserved space for AOT bytes              = -1
+2SCLTEXTAMB            Maximum space for AOT bytes               = -1
+2SCLTEXTJRB            Reserved space for JIT data bytes         = -1
+2SCLTEXTJMB            Maximum space for JIT data bytes          = -1
+2SCLTEXTRWB            ReadWrite bytes                           = 363936
+2SCLTEXTMDA            Metadata bytes                            = 38804
+2SCLTEXTUJL            Temporary JITServer Layer             = false
+2SCLTEXTDAS            Class debug area size                     = 5337088
+2SCLTEXTDAU            Class debug area % used                   = 9%
+2SCLTEXTDAN            Class LineNumberTable bytes               = 184278
+2SCLTEXTDAV            Class LocalVariableTable bytes            = 309582
+2SCLTEXTONA            OS Number Attached (nattach)              = -1
+2SCLTEXTRCB            ROMClass bytes                            = 2106312
+2SCLTEXTAOB            AOT code bytes                            = 79912
+2SCLTEXTADB            AOT data bytes                            = 288
+2SCLTEXTAHB            AOT class hierarchy bytes                 = 2736
+2SCLTEXTATB            AOT thunk bytes                           = 400
+2SCLTEXTJHB            JIT hint bytes                            = 328
+2SCLTEXTJPB            JIT profile bytes                         = 3128
+2SCLTEXTNOB            Java Object bytes                         = 0
+2SCLTEXTZCB            Zip cache bytes                           = 0
+2SCLTEXTSHB            Startup hint bytes                        = 480
+2SCLTEXTJCB            JCL data bytes                            = 0
+2SCLTEXTBDA            Byte data bytes                           = 0
+NULL
+2SCLTEXTNRC            Number ROMClasses                         = 631
+2SCLTEXTNAM            Number AOT Methods                        = 27
+2SCLTEXTNAD            Number AOT Data Entries                   = 1
+2SCLTEXTNAH            Number AOT Class Hierarchy                = 43
+2SCLTEXTNAT            Number AOT Thunks                         = 7
+2SCLTEXTNJH            Number JIT Hints                          = 13
+2SCLTEXTNJP            Number JIT Profiles                       = 26
+2SCLTEXTNCP            Number Classpaths                         = 1
+2SCLTEXTNUR            Number URLs                               = 0
+2SCLTEXTNTK            Number Tokens                             = 0
+2SCLTEXTNOJ            Number Java Objects                       = 0
+2SCLTEXTNZC            Number Zip Caches                         = 0
+2SCLTEXTNSH            Number Startup Hint Entries               = 4
+2SCLTEXTNJC            Number JCL Entries                        = 0
+2SCLTEXTNST            Number Stale classes                      = 0
+2SCLTEXTPST            Percent Stale classes                     = 0
+NULL
+2SCLTEXTCPF            Cache is 11% full
+NULL
+1SCLTEXTCMST       Cache Memory Status
+NULL               ------------------
+1SCLTEXTCNTD           Cache Name                    Feature                  Memory type              Cache path
+NULL
+2SCLTEXTCMDT           sharedcc_root                 CR                       Memory mapped file       /root/.cache/javasharedresources/C290M11F1A64P_sharedcc_root_G43L00
+NULL
+1SCLTEXTCMST       Cache Lock Status
+NULL               ------------------
+1SCLTEXTCNTD           Lock Name                     Lock type                TID owning lock
+NULL
+2SCLTEXTCWRL           Cache write lock              File lock                Unowned
+2SCLTEXTCRWL           Cache read/write lock         File lock                Unowned
+NULL
+NULL
+NULL           ------------------------------------------------------------------------
+0SECTION       CLASSES subcomponent dump routine
+NULL           =================================
+1CLTEXTCLLOS   	Classloader summaries
+1CLTEXTCLLSS   		12345678: 1=primordial,2=extension,3=shareable,4=middleware,5=system,6=trusted,7=application,8=delegating
+2CLTEXTCLLOADER		p---st-- Loader *System*(0x00000000F0020D00)
+3CLNMBRLOADEDLIB		Number of loaded libraries 5
+3CLNMBRLOADEDCL			Number of loaded classes 702
+3CLNMBRSHAREDCL			Number of shared classes 625
+2CLTEXTCLLOADER		-x--st-- Loader jdk/internal/loader/ClassLoaders$PlatformClassLoader(0x00000000F0020F88), Parent *none*(0x0000000000000000)
+3CLNMBRLOADEDLIB		Number of loaded libraries 0
+3CLNMBRLOADEDCL			Number of loaded classes 0
+2CLTEXTCLLOADER		----st-- Loader java/lang/InternalAnonymousClassLoader(0x00000000F0023F88), Parent *none*(0x0000000000000000)
+3CLNMBRLOADEDLIB		Number of loaded libraries 0
+3CLNMBRLOADEDCL			Number of loaded classes 2
+3CLNMBRSHAREDCL			Number of shared classes 2
+2CLTEXTCLLOADER		-----ta- Loader jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38), Parent jdk/internal/loader/ClassLoaders$PlatformClassLoader(0x00000000F0020F88)
+3CLNMBRLOADEDLIB		Number of loaded libraries 0
+3CLNMBRLOADEDCL			Number of loaded classes 1
+1CLTEXTCLLIB   	ClassLoader loaded libraries
+2CLTEXTCLLIB    	Loader *System*(0x00000000F0020D00)
+3CLTEXTLIB   			/usr/bin/Semeru11/lib/default/jclse29
+3CLTEXTLIB   			/usr/bin/Semeru11/lib/java
+3CLTEXTLIB   			/usr/bin/Semeru11/lib/zip
+3CLTEXTLIB   			/usr/bin/Semeru11/lib/default/j9jit29
+3CLTEXTLIB   			/usr/bin/Semeru11/lib/nio
+1CLTEXTCLLOD   	ClassLoader loaded classes
+2CLTEXTCLLOAD  		Loader *System*(0x00000000F0020D00)
+3CLTEXTCLASS   			java/util/concurrent/atomic/AtomicLong(0x00000000001CEC00 shared)
+3CLTEXTCLASS   			java/util/Random(0x00000000001CE300 shared)
+3CLTEXTCLASS   			[Ljava/lang/Thread$State;(0x00000000001CD600)
+3CLTEXTCLASS   			java/lang/Thread$State(0x00000000001CD200 shared)
+3CLTEXTCLASS   			java/util/concurrent/ThreadPoolExecutor$Worker(0x00000000001CCB00 shared)
+3CLTEXTCLASS   			java/util/concurrent/Executors$RunnableAdapter(0x00000000001CC600 shared)
+3CLTEXTCLASS   			java/util/concurrent/Callable(0x00000000001CC400 shared)
+3CLTEXTCLASS   			java/util/concurrent/FutureTask$WaitNode(0x00000000001CC100 shared)
+3CLTEXTCLASS   			java/util/concurrent/FutureTask(0x00000000001CBB00 shared)
+3CLTEXTCLASS   			java/util/concurrent/RunnableFuture(0x00000000001CB300 shared)
+3CLTEXTCLASS   			java/util/concurrent/Future(0x00000000001CB000 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/FieldWriter(0x00000000001CAD00 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/FieldVisitor(0x00000000001CA600 shared)
+3CLTEXTCLASS   			sun/invoke/util/BytecodeDescriptor(0x00000000001CA200 shared)
+3CLTEXTCLASS   			java/util/concurrent/LinkedBlockingQueue$Node(0x00000000001C9B00 shared)
+3CLTEXTCLASS   			java/util/concurrent/locks/AbstractQueuedSynchronizer$ConditionObject(0x00000000001C9600 shared)
+3CLTEXTCLASS   			java/util/concurrent/locks/Condition(0x00000000001C9100 shared)
+3CLTEXTCLASS   			java/lang/invoke/InstanceFieldVarHandle$InstanceFieldVarHandleOperations$OpObject(0x00000000001C8D00 shared)
+3CLTEXTCLASS   			java/util/concurrent/locks/AbstractQueuedSynchronizer$Node(0x00000000001C8600 shared)
+3CLTEXTCLASS   			[Ljava/lang/invoke/VarHandle$AccessMode;(0x00000000001C8200)
+3CLTEXTCLASS   			[Ljava/lang/invoke/VarHandle$AccessType;(0x00000000001C8000)
+3CLTEXTCLASS   			java/lang/invoke/VarHandle$AccessType(0x00000000001C7D00 shared)
+3CLTEXTCLASS   			java/lang/invoke/VarHandle$AccessMode(0x00000000001C7600 shared)
+3CLTEXTCLASS   			java/lang/invoke/InstanceFieldVarHandle$InstanceFieldVarHandleOperations$OpInt(0x00000000001C6B00 shared)
+3CLTEXTCLASS   			java/lang/invoke/InstanceFieldVarHandle$InstanceFieldVarHandleOperations(0x00000000001C6200 shared)
+3CLTEXTCLASS   			java/lang/invoke/VarHandle$VarHandleOperations(0x00000000001C6000 shared)
+3CLTEXTCLASS   			java/lang/invoke/InstanceFieldVarHandle(0x00000000001C5800 shared)
+3CLTEXTCLASS   			java/util/concurrent/locks/ReentrantLock$NonfairSync(0x00000000001C5200 shared)
+3CLTEXTCLASS   			java/util/concurrent/locks/ReentrantLock$Sync(0x00000000001C4A00 shared)
+3CLTEXTCLASS   			java/util/concurrent/locks/AbstractQueuedSynchronizer(0x00000000001C4500 shared)
+3CLTEXTCLASS   			java/util/concurrent/LinkedBlockingQueue(0x00000000001C3000 shared)
+3CLTEXTCLASS   			java/util/concurrent/BlockingQueue(0x00000000001C1F00 shared)
+3CLTEXTCLASS   			java/util/AbstractQueue(0x00000000001C1900 shared)
+3CLTEXTCLASS   			java/util/concurrent/ThreadPoolExecutor$AbortPolicy(0x00000000001C1500 shared)
+3CLTEXTCLASS   			java/util/concurrent/RejectedExecutionHandler(0x00000000001C1300 shared)
+3CLTEXTCLASS   			java/util/concurrent/ThreadPoolExecutor(0x00000000001C0F00 shared)
+3CLTEXTCLASS   			[Ljava/lang/invoke/MethodHandle;(0x00000000001BB500)
+3CLTEXTCLASS   			java/util/concurrent/AbstractExecutorService(0x00000000001BA500 shared)
+3CLTEXTCLASS   			java/util/concurrent/ExecutorService(0x00000000001B9D00 shared)
+3CLTEXTCLASS   			java/util/concurrent/Executor(0x00000000001B9B00 shared)
+3CLTEXTCLASS   			java/util/concurrent/Executors(0x00000000001B9900 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodHandles(0x00000000001B9100 shared)
+3CLTEXTCLASS   			java/lang/invoke/ConstantCallSite(0x00000000001B6A00 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/DelegatingConstructorAccessorImpl(0x00000000001B6700 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/NativeConstructorAccessorImpl(0x00000000001B6200 shared)
+3CLTEXTCLASS   			java/util/IdentityHashMap$KeyIterator(0x00000000001B5F00 shared)
+3CLTEXTCLASS   			java/util/IdentityHashMap$IdentityHashMapIterator(0x00000000001B5B00 shared)
+3CLTEXTCLASS   			[Ljava/lang/reflect/Constructor;(0x00000000001B5800)
+3CLTEXTCLASS   			java/lang/invoke/InnerClassLambdaMetafactory$1(0x00000000001B5400 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/WaitLoop(0x00000000001B5000 shared)
+3CLTEXTCLASS   			sun/invoke/util/Wrapper$Format(0x00000000001B4600 shared)
+3CLTEXTCLASS   			[Lsun/invoke/util/Wrapper;(0x00000000001B4400)
+3CLTEXTCLASS   			sun/invoke/util/Wrapper(0x00000000001B4100 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/AttachHandler$1(0x00000000001B2500 shared)
+3CLTEXTCLASS   			[[I(0x00000000001B2200)
+3CLTEXTCLASS   			[Ljava/util/concurrent/TimeUnit;(0x00000000001B2000)
+3CLTEXTCLASS   			java/lang/invoke/InnerClassLambdaMetafactory$ForwardingMethodGenerator(0x00000000001B1A00 shared)
+3CLTEXTCLASS   			java/lang/invoke/TypeConvertingMethodAdapter(0x00000000001B1300 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/AnnotationWriter(0x00000000001B0900 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/AnnotationVisitor(0x00000000001B0000 shared)
+3CLTEXTCLASS   			java/util/concurrent/TimeUnit(0x00000000001AFA00 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/Frame(0x00000000001AF100 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/Label(0x00000000001AE100 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/MethodWriter(0x00000000001ADD00 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/MethodVisitor(0x00000000001AC200 shared)
+3CLTEXTCLASS   			[Ljdk/internal/org/objectweb/asm/Item;(0x00000000001ABA00)
+3CLTEXTCLASS   			java/io/FileOutputStream$1(0x00000000001AB800 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/Item(0x00000000001AB400 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/ByteVector(0x00000000001AAE00 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/ClassWriter(0x00000000001AA900 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/ClassVisitor(0x00000000001A8E00 shared)
+3CLTEXTCLASS   			sun/nio/cs/UTF_16(0x00000000001A8A00 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodHandleInfoImpl(0x00000000001A8500 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodHandleInfo(0x00000000001A7E00 shared)
+3CLTEXTCLASS   			sun/nio/cs/UTF_16LE(0x00000000001A7800 shared)
+3CLTEXTCLASS   			sun/security/action/GetBooleanAction(0x00000000001A7400 shared)
+3CLTEXTCLASS   			[Ljdk/internal/org/objectweb/asm/Type;(0x00000000001A7200)
+3CLTEXTCLASS   			sun/nio/cs/UTF_16BE(0x00000000001A6E00 shared)
+3CLTEXTCLASS   			jdk/internal/org/objectweb/asm/Type(0x00000000001A6B00 shared)
+3CLTEXTCLASS   			java/nio/charset/StandardCharsets(0x00000000001A5C00 shared)
+3CLTEXTCLASS   			java/lang/invoke/InnerClassLambdaMetafactory(0x00000000001A5700 shared)
+3CLTEXTCLASS   			java/lang/invoke/AbstractValidatingLambdaMetafactory(0x00000000001A4700 shared)
+3CLTEXTCLASS   			[Ljava/lang/invoke/MethodType;(0x00000000001A4000)
+3CLTEXTCLASS   			sun/nio/cs/StandardCharsets$Cache(0x00000000001A3D00 shared)
+3CLTEXTCLASS   			java/lang/invoke/ThunkKeyWithObject(0x00000000001A3100 shared)
+3CLTEXTCLASS   			java/lang/invoke/ConvertHandle$FilterHelpers(0x00000000001A2F00 shared)
+3CLTEXTCLASS   			java/lang/invoke/AsTypeHandle(0x00000000001A1200 shared)
+3CLTEXTCLASS   			java/lang/invoke/ArgumentConversionHandle(0x00000000001A0A00 shared)
+3CLTEXTCLASS   			sun/nio/cs/StandardCharsets$Aliases(0x00000000001A0500 shared)
+3CLTEXTCLASS   			java/lang/invoke/SecurityFrameInjector$SecurityFrameInjectorLoaderLock(0x000000000019EA00 shared)
+3CLTEXTCLASS   			sun/util/PreHashedMap(0x000000000019E400 shared)
+3CLTEXTCLASS   			java/lang/invoke/SecurityFrameInjector(0x000000000019E000 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodHandles$Lookup$VMLangAccessGetter(0x000000000019D800 shared)
+3CLTEXTCLASS   			java/lang/invoke/ThunkTable$Properties$1(0x000000000019D400 shared)
+3CLTEXTCLASS   			java/lang/invoke/ThunkTable$Properties(0x000000000019D100 shared)
+3CLTEXTCLASS   			java/lang/invoke/ThunkTable(0x000000000019CD00 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodCacheKey(0x000000000019C900 shared)
+3CLTEXTCLASS   			java/lang/invoke/CacheKey(0x000000000019C700 shared)
+3CLTEXTCLASS   			java/lang/ClassValue$ClassValueMap(0x000000000019BE00 shared)
+3CLTEXTCLASS   			java/lang/ClassValue$Version(0x000000000019BA00 shared)
+3CLTEXTCLASS   			java/lang/ClassValue$Identity(0x000000000019B700 shared)
+3CLTEXTCLASS   			[Ljava/lang/ClassValue$Entry;(0x0000000000193200)
+3CLTEXTCLASS   			java/lang/ClassValue$Entry(0x0000000000192C00 shared)
+3CLTEXTCLASS   			java/lang/invoke/Cache(0x0000000000192800 shared)
+3CLTEXTCLASS   			java/lang/ClassValue(0x0000000000192300 shared)
+3CLTEXTCLASS   			java/lang/invoke/HandleCache(0x0000000000191B00 shared)
+3CLTEXTCLASS   			java/lang/invoke/LambdaMetafactory(0x0000000000191400 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixFileAttributeViews$Posix(0x0000000000190E00 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixFileAttributeViews$Basic(0x0000000000190400 shared)
+3CLTEXTCLASS   			sun/nio/fs/AbstractBasicFileAttributeView(0x0000000000190000 shared)
+3CLTEXTCLASS   			sun/nio/fs/DynamicFileAttributeView(0x000000000018FA00 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixFileAttributeViews(0x000000000018F700 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodType$InternTableAddLock(0x000000000018F400 shared)
+3CLTEXTCLASS   			java/nio/file/attribute/UserDefinedFileAttributeView(0x000000000018F100 shared)
+3CLTEXTCLASS   			java/nio/file/attribute/DosFileAttributeView(0x000000000018ED00 shared)
+3CLTEXTCLASS   			java/nio/file/attribute/PosixFileAttributeView(0x000000000018EA00 shared)
+3CLTEXTCLASS   			java/nio/file/attribute/FileOwnerAttributeView(0x000000000018E800 shared)
+3CLTEXTCLASS   			java/nio/file/attribute/BasicFileAttributeView(0x000000000018E500 shared)
+3CLTEXTCLASS   			java/nio/file/attribute/FileAttributeView(0x000000000018E300 shared)
+3CLTEXTCLASS   			java/nio/file/attribute/AttributeView(0x000000000018E100 shared)
+3CLTEXTCLASS   			java/nio/file/attribute/DosFileAttributes(0x000000000018DF00 shared)
+3CLTEXTCLASS   			java/lang/InterruptedException(0x000000000018DC00 shared)
+3CLTEXTCLASS   			java/nio/file/FileSystems$DefaultFileSystemHolder$1(0x000000000018D800 shared)
+3CLTEXTCLASS   			java/lang/ClassLoader$NamedPackageProvider(0x000000000018D500 shared)
+3CLTEXTCLASS   			java/nio/file/FileSystems$DefaultFileSystemHolder(0x000000000018D200 shared)
+3CLTEXTCLASS   			sun/security/util/Debug(0x000000000018CB00 shared)
+3CLTEXTCLASS   			java/security/SecureClassLoader$DebugHolder(0x000000000018C000 shared)
+3CLTEXTCLASS   			java/security/UnresolvedPermission(0x000000000018BD00 shared)
+3CLTEXTCLASS   			java/security/AllPermission(0x000000000018B100 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/Advertisement(0x000000000018AC00 shared)
+3CLTEXTCLASS   			java/security/BasicPermissionCollection(0x000000000018A200 shared)
+3CLTEXTCLASS   			java/security/Permissions$1(0x0000000000189A00 shared)
+3CLTEXTCLASS   			java/lang/RuntimePermission(0x0000000000189700 shared)
+3CLTEXTCLASS   			java/security/Permissions(0x0000000000189300 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/TargetDirectory(0x0000000000188A00 shared)
+3CLTEXTCLASS   			sun/security/util/LazyCodeSourcePermissionCollection(0x0000000000188100 shared)
+3CLTEXTCLASS   			java/security/PermissionCollection(0x0000000000187900 shared)
+3CLTEXTCLASS   			java/security/SecureClassLoader$1(0x0000000000187500 shared)
+3CLTEXTCLASS   			java/security/SecureClassLoader$CodeSourceKey(0x0000000000187100 shared)
+3CLTEXTCLASS   			java/io/FileInputStream$1(0x0000000000186E00 shared)
+3CLTEXTCLASS   			[Ljava/io/File;(0x0000000000186C00)
+3CLTEXTCLASS   			sun/nio/ByteBuffered(0x0000000000186A00 shared)
+3CLTEXTCLASS   			java/io/FileCleanable(0x0000000000186500 shared)
+3CLTEXTCLASS   			jdk/internal/loader/URLClassPath$FileLoader$1(0x0000000000186000 shared)
+3CLTEXTCLASS   			jdk/internal/loader/Resource(0x0000000000185900 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/CommonDirectory$DirectorySampler(0x0000000000185600 shared)
+3CLTEXTCLASS   			java/io/FileFilter(0x0000000000185400 shared)
+3CLTEXTCLASS   			jdk/internal/loader/URLClassPath$FileLoader(0x0000000000184F00 shared)
+3CLTEXTCLASS   			jdk/internal/loader/URLClassPath$Loader(0x0000000000184900 shared)
+3CLTEXTCLASS   			jdk/internal/loader/URLClassPath$3(0x0000000000184400 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/FileLock$syncObject(0x0000000000184200 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/FileLock(0x0000000000183E00 shared)
+3CLTEXTCLASS   			sun/util/locale/InternalLocaleBuilder$CaseInsensitiveChar(0x0000000000183600 shared)
+3CLTEXTCLASS   			sun/util/locale/LocaleUtils(0x0000000000183200 shared)
+3CLTEXTCLASS   			sun/util/locale/LocaleObjectCache$CacheEntry(0x0000000000182D00 shared)
+3CLTEXTCLASS   			sun/util/locale/BaseLocale$Key(0x0000000000182900 shared)
+3CLTEXTCLASS   			sun/util/locale/BaseLocale$Cache(0x0000000000182300 shared)
+3CLTEXTCLASS   			sun/util/locale/BaseLocale(0x0000000000181F00 shared)
+3CLTEXTCLASS   			java/util/Locale$Cache(0x0000000000181800 shared)
+3CLTEXTCLASS   			sun/util/locale/LocaleObjectCache(0x0000000000181400 shared)
+3CLTEXTCLASS   			java/util/Locale(0x0000000000180F00 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/CommonDirectory$syncObject(0x000000000017EC00 shared)
+3CLTEXTCLASS   			sun/net/util/URLUtil(0x000000000017E900 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/CommonDirectory(0x000000000017E400 shared)
+3CLTEXTCLASS   			java/lang/StringCoding$Result(0x000000000017D400 shared)
+3CLTEXTCLASS   			sun/util/locale/InternalLocaleBuilder(0x0000000000177200 shared)
+3CLTEXTCLASS   			sun/launcher/LauncherHelper(0x0000000000176500 shared)
+3CLTEXTCLASS   			java/lang/ApplicationShutdownHooks$1(0x0000000000175B00 shared)
+3CLTEXTCLASS   			java/lang/ApplicationShutdownHooks(0x0000000000175900 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/AttachHandler$teardownHook(0x0000000000175300 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/IPC$syncObject(0x0000000000174B00 shared)
+3CLTEXTCLASS   			java/util/RegularEnumSet(0x0000000000174300 shared)
+3CLTEXTCLASS   			[Ljava/lang/Enum;(0x0000000000174000)
+3CLTEXTCLASS   			jdk/internal/reflect/DelegatingMethodAccessorImpl(0x0000000000173D00 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/NativeMethodAccessorImpl(0x0000000000173900 shared)
+3CLTEXTCLASS   			sun/reflect/annotation/AnnotationParser(0x0000000000173700 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/ConstantPool(0x0000000000172000 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/CallerSensitive(0x0000000000171700 shared)
+3CLTEXTCLASS   			java/lang/Class$5(0x0000000000171400 shared)
+3CLTEXTCLASS   			java/security/PrivilegedExceptionAction(0x0000000000171200 shared)
+3CLTEXTCLASS   			java/lang/Class$ReflectCache(0x0000000000170A00 shared)
+3CLTEXTCLASS   			java/lang/Class$CacheKey(0x0000000000170400 shared)
+3CLTEXTCLASS   			[Ljava/lang/reflect/Member;(0x000000000016FF00)
+3CLTEXTCLASS   			java/lang/Class$EnumVars(0x000000000016FC00 shared)
+3CLTEXTCLASS   			java/util/EnumSet(0x0000000000154D00 shared)
+3CLTEXTCLASS   			[Ljava/nio/file/attribute/PosixFilePermission;(0x0000000000154600)
+3CLTEXTCLASS   			java/nio/file/attribute/PosixFilePermission(0x0000000000154100 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/IPC(0x0000000000153E00 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/AttachHandler$AttachStateSync(0x0000000000152D00 shared)
+3CLTEXTCLASS   			[Lopenj9/internal/tools/attach/target/AttachHandler$AttachStateValues;(0x0000000000152B00)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/AttachHandler$AttachStateValues(0x0000000000152700 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/AttachHandler$syncObject(0x0000000000152400 shared)
+3CLTEXTCLASS   			java/util/Vector(0x0000000000152000 shared)
+3CLTEXTCLASS   			openj9/internal/tools/attach/target/AttachHandler(0x0000000000150500 shared)
+3CLTEXTCLASS   			java/lang/Shutdown$Lock(0x000000000014F300 shared)
+3CLTEXTCLASS   			[Ljava/lang/Runnable;(0x000000000014F100)
+3CLTEXTCLASS   			java/lang/Shutdown(0x000000000014ED00 shared)
+3CLTEXTCLASS   			com/ibm/jvm/TracePermission(0x000000000014E800 shared)
+3CLTEXTCLASS   			com/ibm/jvm/Trace(0x000000000014CD00 shared)
+3CLTEXTCLASS   			openj9/internal/criu/CRIUDumpPermission(0x000000000014CA00 shared)
+3CLTEXTCLASS   			java/security/BasicPermission(0x000000000014C400 shared)
+3CLTEXTCLASS   			java/security/Permission(0x000000000014BF00 shared)
+3CLTEXTCLASS   			java/security/Guard(0x000000000014BD00 shared)
+3CLTEXTCLASS   			openj9/internal/criu/InternalCRIUSupport(0x000000000014BA00 shared)
+3CLTEXTCLASS   			java/lang/reflect/InvocationTargetException(0x0000000000149E00 shared)
+3CLTEXTCLASS   			java/lang/invoke/ILGenMacros(0x0000000000149B00 shared)
+3CLTEXTCLASS   			java/lang/invoke/ThunkKey(0x0000000000148E00 shared)
+3CLTEXTCLASS   			java/lang/invoke/ComputedCalls(0x0000000000148B00 shared)
+3CLTEXTCLASS   			com/ibm/oti/lang/ArgumentHelper(0x0000000000148500 shared)
+3CLTEXTCLASS   			java/lang/ClassLoader$ClassNameBasedLock(0x0000000000148300 shared)
+3CLTEXTCLASS   			java/lang/ThreadDeath(0x0000000000148000 shared)
+3CLTEXTCLASS   			jdk/internal/misc/Signal$NativeHandler(0x0000000000147C00 shared)
+3CLTEXTCLASS   			jdk/internal/misc/Signal(0x0000000000147800 shared)
+3CLTEXTCLASS   			java/lang/Terminator$1(0x0000000000147100 shared)
+3CLTEXTCLASS   			jdk/internal/misc/Signal$Handler(0x0000000000146F00 shared)
+3CLTEXTCLASS   			java/lang/Terminator(0x0000000000146C00 shared)
+3CLTEXTCLASS   			java/io/FileInputStream(0x0000000000146600 shared)
+3CLTEXTCLASS   			java/io/BufferedInputStream(0x0000000000145C00 shared)
+3CLTEXTCLASS   			java/io/FilterInputStream(0x0000000000145400 shared)
+3CLTEXTCLASS   			java/io/InputStream(0x0000000000144C00 shared)
+3CLTEXTCLASS   			jdk/internal/loader/BuiltinClassLoader$1(0x0000000000144900 shared)
+3CLTEXTCLASS   			jdk/internal/module/IllegalAccessLogger(0x0000000000144600 shared)
+3CLTEXTCLASS   			java/util/HashMap$EntryIterator(0x0000000000143700 shared)
+3CLTEXTCLASS   			java/util/HashMap$EntrySet(0x0000000000143100 shared)
+3CLTEXTCLASS   			jdk/internal/module/ModuleBootstrap$2(0x0000000000142D00 shared)
+3CLTEXTCLASS   			java/util/HashMap$ValueIterator(0x0000000000142A00 shared)
+3CLTEXTCLASS   			java/util/HashMap$Values(0x0000000000142400 shared)
+3CLTEXTCLASS   			jdk/internal/module/IllegalAccessLogger$Builder(0x0000000000142000 shared)
+3CLTEXTCLASS   			[Ljdk/internal/module/IllegalAccessLogger$Mode;(0x0000000000141D00)
+3CLTEXTCLASS   			jdk/internal/module/IllegalAccessLogger$Mode(0x0000000000141900 shared)
+3CLTEXTCLASS   			java/lang/ModuleLayer$Controller(0x0000000000141400 shared)
+3CLTEXTCLASS   			java/util/HashMap$KeyIterator(0x0000000000141100 shared)
+3CLTEXTCLASS   			java/util/HashMap$HashIterator(0x0000000000140D00 shared)
+3CLTEXTCLASS   			java/util/HashMap$KeySet(0x0000000000140700 shared)
+3CLTEXTCLASS   			jdk/internal/module/ServicesCatalog$ServiceProvider(0x0000000000140300 shared)
+3CLTEXTCLASS   			java/util/concurrent/CopyOnWriteArrayList(0x000000000013FC00 shared)
+3CLTEXTCLASS   			java/util/Collections$UnmodifiableCollection$1(0x000000000013E600 shared)
+3CLTEXTCLASS   			java/util/ArrayList$Itr(0x000000000013E100 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$ListItr(0x000000000013DC00 shared)
+3CLTEXTCLASS   			java/util/ListIterator(0x000000000013D800 shared)
+3CLTEXTCLASS   			java/lang/ModuleLayer(0x000000000013D500 shared)
+3CLTEXTCLASS   			jdk/internal/module/ModuleLoaderMap$Mapper(0x0000000000138400 shared)
+3CLTEXTCLASS   			jdk/internal/module/ModuleLoaderMap(0x0000000000138100 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$MapN$MapNIterator(0x0000000000137800 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$MapN$1(0x0000000000137400 shared)
+3CLTEXTCLASS   			java/util/AbstractMap$1$1(0x0000000000137000 shared)
+3CLTEXTCLASS   			java/util/AbstractMap$1(0x0000000000136B00 shared)
+3CLTEXTCLASS   			[Ljava/lang/module/ResolvedModule;(0x0000000000136800)
+3CLTEXTCLASS   			java/lang/module/ResolvedModule(0x0000000000136300 shared)
+3CLTEXTCLASS   			java/lang/module/Configuration(0x0000000000135E00 shared)
+3CLTEXTCLASS   			jdk/internal/module/Modules(0x0000000000135300 shared)
+3CLTEXTCLASS   			java/net/URI$Parser(0x0000000000134500 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixUriUtils(0x0000000000133700 shared)
+3CLTEXTCLASS   			[Lsun/nio/fs/NativeBuffer;(0x0000000000132F00)
+3CLTEXTCLASS   			sun/nio/fs/NativeBuffer$Deallocator(0x0000000000132D00 shared)
+3CLTEXTCLASS   			[Ljava/security/Principal;(0x0000000000132B00)
+3CLTEXTCLASS   			java/security/Principal(0x0000000000132900 shared)
+3CLTEXTCLASS   			java/security/ProtectionDomain$Key(0x0000000000132700 shared)
+3CLTEXTCLASS   			[Ljava/security/ProtectionDomain;(0x0000000000132500)
+3CLTEXTCLASS   			java/security/AccessControlContext(0x0000000000132200 shared)
+3CLTEXTCLASS   			jdk/internal/ref/CleanerImpl$CleanerCleanable(0x0000000000130A00 shared)
+3CLTEXTCLASS   			jdk/internal/ref/CleanerImpl$SoftCleanableRef(0x0000000000130500 shared)
+3CLTEXTCLASS   			jdk/internal/ref/SoftCleanable(0x000000000012FF00 shared)
+3CLTEXTCLASS   			jdk/internal/ref/CleanerImpl$WeakCleanableRef(0x000000000012FB00 shared)
+3CLTEXTCLASS   			jdk/internal/ref/WeakCleanable(0x000000000012F500 shared)
+3CLTEXTCLASS   			jdk/internal/ref/CleanerImpl$PhantomCleanableRef(0x000000000012F000 shared)
+3CLTEXTCLASS   			jdk/internal/ref/PhantomCleanable(0x000000000012EA00 shared)
+3CLTEXTCLASS   			java/lang/ref/Cleaner$Cleanable(0x000000000012E700 shared)
+3CLTEXTCLASS   			jdk/internal/ref/CleanerImpl(0x000000000012E400 shared)
+3CLTEXTCLASS   			java/lang/ref/Cleaner$1(0x000000000012DE00 shared)
+3CLTEXTCLASS   			java/util/function/Function(0x000000000012DA00 shared)
+3CLTEXTCLASS   			java/lang/ref/Cleaner(0x000000000012D600 shared)
+3CLTEXTCLASS   			jdk/internal/ref/CleanerFactory$1(0x000000000012D400 shared)
+3CLTEXTCLASS   			java/util/concurrent/ThreadFactory(0x000000000012D200 shared)
+3CLTEXTCLASS   			jdk/internal/ref/CleanerFactory(0x000000000012D000 shared)
+3CLTEXTCLASS   			sun/nio/fs/NativeBuffer(0x000000000012CB00 shared)
+3CLTEXTCLASS   			java/util/IdentityHashMap$KeySet(0x000000000012C400 shared)
+3CLTEXTCLASS   			java/util/Collections$SetFromMap(0x000000000012BB00 shared)
+3CLTEXTCLASS   			java/util/IdentityHashMap(0x000000000012B700 shared)
+3CLTEXTCLASS   			jdk/internal/misc/TerminatingThreadLocal$1(0x000000000012A800 shared)
+3CLTEXTCLASS   			sun/nio/fs/NativeBuffers$1(0x000000000012A500 shared)
+3CLTEXTCLASS   			sun/nio/fs/NativeBuffers(0x000000000012A100 shared)
+3CLTEXTCLASS   			jdk/internal/misc/InnocuousThread(0x0000000000128F00 shared)
+3CLTEXTCLASS   			java/nio/file/Files(0x0000000000128C00 shared)
+3CLTEXTCLASS   			[Ljava/nio/file/LinkOption;(0x0000000000127500)
+3CLTEXTCLASS   			java/nio/file/LinkOption(0x0000000000127200 shared)
+3CLTEXTCLASS   			java/nio/file/CopyOption(0x0000000000127000 shared)
+3CLTEXTCLASS   			[Ljava/nio/charset/CoderResult;(0x0000000000126E00)
+3CLTEXTCLASS   			java/nio/charset/CoderResult(0x0000000000126A00 shared)
+3CLTEXTCLASS   			java/nio/HeapCharBuffer(0x0000000000125A00 shared)
+3CLTEXTCLASS   			java/nio/CharBuffer(0x0000000000124C00 shared)
+3CLTEXTCLASS   			java/lang/Readable(0x0000000000123F00 shared)
+3CLTEXTCLASS   			jdk/internal/misc/TerminatingThreadLocal(0x0000000000123A00 shared)
+3CLTEXTCLASS   			[Ljava/lang/ThreadLocal$ThreadLocalMap$Entry;(0x0000000000123700)
+3CLTEXTCLASS   			java/lang/ThreadLocal$ThreadLocalMap$Entry(0x0000000000123400 shared)
+3CLTEXTCLASS   			java/lang/ThreadLocal$ThreadLocalMap(0x0000000000122E00 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixMountEntry(0x0000000000122900 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixFileStoreAttributes(0x0000000000122500 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixFileAttributes(0x0000000000122100 shared)
+3CLTEXTCLASS   			java/nio/file/attribute/PosixFileAttributes(0x0000000000121600 shared)
+3CLTEXTCLASS   			java/nio/file/attribute/BasicFileAttributes(0x0000000000121400 shared)
+3CLTEXTCLASS   			com/ibm/oti/util/Util(0x0000000000120F00 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixNativeDispatcher$1(0x0000000000120300 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixNativeDispatcher(0x0000000000120100 shared)
+3CLTEXTCLASS   			java/lang/StringCoding$1(0x000000000011EF00 shared)
+3CLTEXTCLASS   			sun/nio/cs/US_ASCII(0x000000000011EA00 shared)
+3CLTEXTCLASS   			sun/nio/cs/ISO_8859_1(0x000000000011E600 shared)
+3CLTEXTCLASS   			java/lang/StringCoding(0x000000000011E300 shared)
+3CLTEXTCLASS   			sun/nio/fs/Util(0x000000000011CE00 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixPath(0x000000000011C600 shared)
+3CLTEXTCLASS   			sun/nio/fs/LinuxFileSystem(0x000000000011AE00 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixFileSystem(0x000000000011A700 shared)
+3CLTEXTCLASS   			java/nio/file/FileSystem(0x0000000000119D00 shared)
+3CLTEXTCLASS   			[Ljava/nio/file/StandardOpenOption;(0x0000000000119A00)
+3CLTEXTCLASS   			java/nio/file/StandardOpenOption(0x0000000000119500 shared)
+3CLTEXTCLASS   			java/nio/file/OpenOption(0x0000000000119300 shared)
+3CLTEXTCLASS   			sun/nio/fs/LinuxFileSystemProvider(0x0000000000118A00 shared)
+3CLTEXTCLASS   			sun/nio/fs/UnixFileSystemProvider(0x0000000000118100 shared)
+3CLTEXTCLASS   			sun/nio/fs/AbstractFileSystemProvider(0x0000000000116F00 shared)
+3CLTEXTCLASS   			java/nio/file/spi/FileSystemProvider(0x0000000000116B00 shared)
+3CLTEXTCLASS   			sun/nio/fs/DefaultFileSystemProvider(0x0000000000115D00 shared)
+3CLTEXTCLASS   			java/nio/file/FileSystems(0x0000000000115A00 shared)
+3CLTEXTCLASS   			java/nio/file/Path(0x0000000000115400 shared)
+3CLTEXTCLASS   			java/nio/file/Watchable(0x0000000000114B00 shared)
+3CLTEXTCLASS   			java/nio/file/Paths(0x0000000000114800 shared)
+3CLTEXTCLASS   			jdk/internal/loader/BuiltinClassLoader$2(0x0000000000114600 shared)
+3CLTEXTCLASS   			sun/net/www/protocol/jrt/Handler(0x0000000000114300 shared)
+3CLTEXTCLASS   			jdk/internal/loader/BuiltinClassLoader$LoadedModule(0x0000000000113D00 shared)
+3CLTEXTCLASS   			java/util/Optional(0x0000000000113800 shared)
+3CLTEXTCLASS   			jdk/internal/module/ModuleBootstrap$Counters(0x0000000000113200 shared)
+3CLTEXTCLASS   			jdk/internal/module/SystemModuleFinders$SystemModuleFinder(0x0000000000112C00 shared)
+3CLTEXTCLASS   			java/lang/module/ModuleFinder(0x0000000000112A00 shared)
+3CLTEXTCLASS   			jdk/internal/module/SystemModuleFinders$3(0x0000000000112600 shared)
+3CLTEXTCLASS   			jdk/internal/module/ModuleHashes$HashSupplier(0x0000000000112400 shared)
+3CLTEXTCLASS   			java/util/KeyValueHolder(0x0000000000111F00 shared)
+3CLTEXTCLASS   			jdk/internal/module/ModuleReferenceImpl(0x0000000000111800 shared)
+3CLTEXTCLASS   			jdk/internal/module/SystemModuleFinders$2(0x0000000000111500 shared)
+3CLTEXTCLASS   			java/util/function/Supplier(0x0000000000111300 shared)
+3CLTEXTCLASS   			[Ljava/lang/module/ModuleReference;(0x0000000000110E00)
+3CLTEXTCLASS   			java/lang/module/ModuleReference(0x0000000000110B00 shared)
+3CLTEXTCLASS   			[Ljdk/internal/module/ModuleResolution;(0x0000000000110800)
+3CLTEXTCLASS   			jdk/internal/module/ModuleResolution(0x0000000000110200 shared)
+3CLTEXTCLASS   			java/util/Collections$UnmodifiableMap(0x000000000010FB00 shared)
+3CLTEXTCLASS   			jdk/internal/module/ModuleHashes$Builder(0x000000000010F300 shared)
+3CLTEXTCLASS   			[Ljdk/internal/module/ModuleHashes;(0x000000000010F100)
+3CLTEXTCLASS   			jdk/internal/module/ModuleHashes(0x000000000010ED00 shared)
+3CLTEXTCLASS   			[Ljdk/internal/module/ModuleTarget;(0x000000000010E500)
+3CLTEXTCLASS   			jdk/internal/module/ModuleTarget(0x000000000010E300 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$ListN(0x000000000010DE00 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$Set12$1(0x000000000010DA00 shared)
+3CLTEXTCLASS   			[Ljava/lang/module/ModuleDescriptor$Requires$Modifier;(0x000000000010D700)
+3CLTEXTCLASS   			java/lang/module/ModuleDescriptor$Requires$Modifier(0x000000000010D300 shared)
+3CLTEXTCLASS   			[Ljava/lang/module/ModuleDescriptor$Modifier;(0x000000000010D000)
+3CLTEXTCLASS   			java/lang/module/ModuleDescriptor$Modifier(0x000000000010CC00 shared)
+3CLTEXTCLASS   			[Ljava/lang/Integer;(0x000000000010C900)
+3CLTEXTCLASS   			java/lang/Integer$IntegerCache(0x000000000010C500 shared)
+3CLTEXTCLASS   			java/lang/module/ModuleDescriptor$Version(0x000000000010C100 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$List12(0x000000000010BA00 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$AbstractImmutableList(0x000000000010AE00 shared)
+3CLTEXTCLASS   			[Ljava/lang/module/ModuleDescriptor$Provides;(0x000000000010AB00)
+3CLTEXTCLASS   			java/lang/module/ModuleDescriptor$Provides(0x000000000010A600 shared)
+3CLTEXTCLASS   			[Ljava/lang/module/ModuleDescriptor$Opens;(0x000000000010A300)
+3CLTEXTCLASS   			java/lang/module/ModuleDescriptor$Opens(0x0000000000109D00 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$SetN$SetNIterator(0x0000000000109900 shared)
+3CLTEXTCLASS   			[Ljava/lang/module/ModuleDescriptor$Exports;(0x0000000000109600)
+3CLTEXTCLASS   			java/lang/module/ModuleDescriptor$Exports(0x0000000000109300 shared)
+3CLTEXTCLASS   			java/lang/module/ModuleDescriptor$Requires(0x0000000000101400 shared)
+3CLTEXTCLASS   			jdk/internal/module/Builder(0x0000000000100E00 shared)
+3CLTEXTCLASS   			[Ljava/lang/module/ModuleDescriptor;(0x0000000000100500)
+3CLTEXTCLASS   			jdk/internal/module/SystemModules$default(0x0000000000100100 shared)
+3CLTEXTCLASS   			jdk/internal/module/SystemModules(0x00000000000FAC00 shared)
+3CLTEXTCLASS   			jdk/internal/module/SystemModulesMap(0x00000000000FA900 shared)
+3CLTEXTCLASS   			java/net/URI$1(0x00000000000FA600 shared)
+3CLTEXTCLASS   			jdk/internal/misc/JavaNetUriAccess(0x00000000000FA400 shared)
+3CLTEXTCLASS   			[Ljava/lang/module/ModuleDescriptor$Requires;(0x00000000000F9600)
+3CLTEXTCLASS   			java/net/URI(0x00000000000F9100 shared)
+3CLTEXTCLASS   			jdk/internal/module/SystemModuleFinders(0x00000000000F8200 shared)
+3CLTEXTCLASS   			jdk/internal/module/ArchivedModuleGraph(0x00000000000F7600 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$SetN(0x00000000000F6F00 shared)
+3CLTEXTCLASS   			jdk/internal/module/ModulePatcher(0x00000000000F6A00 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections(0x00000000000F5900 shared)
+3CLTEXTCLASS   			java/lang/module/ModuleDescriptor$1(0x00000000000F5300 shared)
+3CLTEXTCLASS   			jdk/internal/misc/JavaLangModuleAccess(0x00000000000F4F00 shared)
+3CLTEXTCLASS   			java/lang/module/ModuleDescriptor(0x00000000000F4C00 shared)
+3CLTEXTCLASS   			jdk/internal/module/ModuleBootstrap(0x00000000000F3B00 shared)
+3CLTEXTCLASS   			java/lang/InternalAnonymousClassLoader(0x00000000000F1E00 shared)
+3CLTEXTCLASS   			jdk/internal/loader/ClassLoaderValue(0x00000000000F1A00 shared)
+3CLTEXTCLASS   			jdk/internal/loader/AbstractClassLoaderValue(0x00000000000F1100 shared)
+3CLTEXTCLASS   			jdk/internal/module/ServicesCatalog(0x00000000000F0D00 shared)
+3CLTEXTCLASS   			jdk/internal/loader/BootLoader(0x00000000000F0800 shared)
+3CLTEXTCLASS   			jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000000EFB00 shared)
+3CLTEXTCLASS   			jdk/internal/util/Preconditions(0x00000000000EF500 shared)
+3CLTEXTCLASS   			java/util/ArrayDeque(0x00000000000EEC00 shared)
+3CLTEXTCLASS   			java/util/Deque(0x00000000000ED900 shared)
+3CLTEXTCLASS   			java/util/Queue(0x00000000000ED300 shared)
+3CLTEXTCLASS   			sun/net/util/IPAddressUtil(0x00000000000ED000 shared)
+3CLTEXTCLASS   			sun/net/www/protocol/file/Handler(0x00000000000EBB00 shared)
+3CLTEXTCLASS   			java/net/URLStreamHandler(0x00000000000EB600 shared)
+3CLTEXTCLASS   			java/lang/CharacterDataLatin1(0x00000000000EA600 shared)
+3CLTEXTCLASS   			java/lang/CharacterData(0x00000000000E9D00 shared)
+3CLTEXTCLASS   			sun/net/www/ParseUtil(0x00000000000E9A00 shared)
+3CLTEXTCLASS   			java/io/ExpiringCache$Entry(0x00000000000E8B00 shared)
+3CLTEXTCLASS   			[Ljava/io/File$PathStatus;(0x00000000000E8800)
+3CLTEXTCLASS   			java/io/File$PathStatus(0x00000000000E8400 shared)
+3CLTEXTCLASS   			java/lang/Enum(0x00000000000E7D00 shared)
+3CLTEXTCLASS   			java/io/ExpiringCache$1(0x00000000000E7900 shared)
+3CLTEXTCLASS   			java/util/LinkedHashMap(0x00000000000E6D00 shared)
+3CLTEXTCLASS   			java/io/ExpiringCache(0x00000000000E6800 shared)
+3CLTEXTCLASS   			java/io/UnixFileSystem(0x00000000000E6200 shared)
+3CLTEXTCLASS   			java/io/FileSystem(0x00000000000E5300 shared)
+3CLTEXTCLASS   			java/io/DefaultFileSystem(0x00000000000E4C00 shared)
+3CLTEXTCLASS   			java/io/File(0x00000000000E4800 shared)
+3CLTEXTCLASS   			java/util/ArrayList(0x00000000000E2F00 shared)
+3CLTEXTCLASS   			java/net/URL$3(0x00000000000E1B00 shared)
+3CLTEXTCLASS   			jdk/internal/misc/JavaNetURLAccess(0x00000000000E1900 shared)
+3CLTEXTCLASS   			java/net/URL$DefaultFactory(0x00000000000E1300 shared)
+3CLTEXTCLASS   			java/net/URLStreamHandlerFactory(0x00000000000E1100 shared)
+3CLTEXTCLASS   			java/net/URL(0x00000000000E0E00 shared)
+3CLTEXTCLASS   			jdk/internal/loader/URLClassPath(0x00000000000DF600 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$Set12(0x00000000000DE200 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$AbstractImmutableSet(0x00000000000DDB00 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$AbstractImmutableCollection(0x00000000000DD600 shared)
+3CLTEXTCLASS   			jdk/internal/loader/ClassLoaders$PlatformClassLoader(0x00000000000DD000 shared)
+3CLTEXTCLASS   			java/lang/ClassLoader$LazyInitLock(0x00000000000DCC00 shared)
+3CLTEXTCLASS   			[Ljava/util/Hashtable$Entry;(0x00000000000DCA00)
+3CLTEXTCLASS   			java/util/Hashtable$Entry(0x00000000000DC500 shared)
+3CLTEXTCLASS   			java/lang/ClassLoader$AssertionLock(0x00000000000DC200 shared)
+3CLTEXTCLASS   			jdk/internal/loader/ClassLoaders$BootClassLoader(0x00000000000DBE00 shared)
+3CLTEXTCLASS   			jdk/internal/loader/BuiltinClassLoader(0x00000000000DB200 shared)
+3CLTEXTCLASS   			java/security/SecureClassLoader(0x00000000000D9B00 shared)
+3CLTEXTCLASS   			jdk/internal/loader/ClassLoaders(0x00000000000D9600 shared)
+3CLTEXTCLASS   			java/security/ProtectionDomain$JavaSecurityAccessImpl(0x00000000000D8F00 shared)
+3CLTEXTCLASS   			jdk/internal/misc/JavaSecurityAccess(0x00000000000D8D00 shared)
+3CLTEXTCLASS   			sun/security/action/GetPropertyAction(0x00000000000D8900 shared)
+3CLTEXTCLASS   			java/security/ProtectionDomain(0x00000000000D8400 shared)
+3CLTEXTCLASS   			java/util/Collections$SynchronizedMap(0x00000000000D7600 shared)
+3CLTEXTCLASS   			[Ljava/util/WeakHashMap$Entry;(0x00000000000D6F00)
+3CLTEXTCLASS   			java/util/WeakHashMap$Entry(0x00000000000D6A00 shared)
+3CLTEXTCLASS   			java/lang/ClassLoader$ClassNameLockRef(0x00000000000D6600 shared)
+3CLTEXTCLASS   			java/lang/ref/Reference$1(0x00000000000D6300 shared)
+3CLTEXTCLASS   			jdk/internal/misc/JavaLangRefAccess(0x00000000000D6100 shared)
+3CLTEXTCLASS   			java/lang/Class$ReflectRef(0x00000000000D5E00 shared)
+3CLTEXTCLASS   			jdk/internal/ref/Cleaner(0x00000000000D5900 shared)
+3CLTEXTCLASS   			java/lang/ref/PhantomReference(0x00000000000D5600 shared)
+3CLTEXTCLASS   			java/lang/ref/ReferenceQueue(0x00000000000D5000 shared)
+3CLTEXTCLASS   			java/util/WeakHashMap(0x00000000000D4D00 shared)
+3CLTEXTCLASS   			java/io/BufferedWriter(0x00000000000D3C00 shared)
+3CLTEXTCLASS   			java/nio/ByteOrder(0x00000000000D3800 shared)
+3CLTEXTCLASS   			java/nio/HeapByteBuffer(0x00000000000D2600 shared)
+3CLTEXTCLASS   			java/nio/Buffer$1(0x00000000000D2100 shared)
+3CLTEXTCLASS   			jdk/internal/misc/JavaNioAccess(0x00000000000D1F00 shared)
+3CLTEXTCLASS   			java/nio/ByteBuffer(0x00000000000D0F00 shared)
+3CLTEXTCLASS   			java/nio/Buffer(0x00000000000CFB00 shared)
+3CLTEXTCLASS   			java/nio/charset/CodingErrorAction(0x00000000000CF200 shared)
+3CLTEXTCLASS   			sun/nio/cs/UTF_8$Encoder(0x00000000000CEB00 shared)
+3CLTEXTCLASS   			java/nio/charset/CharsetEncoder(0x00000000000CE700 shared)
+3CLTEXTCLASS   			sun/nio/cs/StreamEncoder(0x00000000000CD800 shared)
+3CLTEXTCLASS   			java/io/OutputStreamWriter(0x00000000000CC700 shared)
+3CLTEXTCLASS   			java/io/Writer(0x00000000000CC000 shared)
+3CLTEXTCLASS   			java/io/PrintStream(0x00000000000CBC00 shared)
+3CLTEXTCLASS   			java/io/FileOutputStream(0x00000000000CAB00 shared)
+3CLTEXTCLASS   			java/io/BufferedOutputStream(0x00000000000CA000 shared)
+3CLTEXTCLASS   			java/io/FilterOutputStream(0x00000000000C9C00 shared)
+3CLTEXTCLASS   			java/io/OutputStream(0x00000000000C9900 shared)
+3CLTEXTCLASS   			java/io/Flushable(0x00000000000C9500 shared)
+3CLTEXTCLASS   			java/io/Closeable(0x00000000000C9300 shared)
+3CLTEXTCLASS   			java/lang/AutoCloseable(0x00000000000C9100 shared)
+3CLTEXTCLASS   			java/io/FileDescriptor$1(0x00000000000C8C00 shared)
+3CLTEXTCLASS   			jdk/internal/misc/JavaIOFileDescriptorAccess(0x00000000000C8800 shared)
+3CLTEXTCLASS   			java/io/FileDescriptor(0x00000000000C8300 shared)
+3CLTEXTCLASS   			sun/nio/cs/UTF_8(0x00000000000C7B00 shared)
+3CLTEXTCLASS   			sun/nio/cs/Unicode(0x00000000000C7800 shared)
+3CLTEXTCLASS   			sun/nio/cs/HistoricallyNamedCharset(0x00000000000C7200 shared)
+3CLTEXTCLASS   			java/util/concurrent/atomic/AtomicInteger(0x00000000000C6C00 shared)
+3CLTEXTCLASS   			java/lang/ThreadLocal(0x00000000000C6000 shared)
+3CLTEXTCLASS   			sun/nio/cs/StandardCharsets(0x00000000000C5D00 shared)
+3CLTEXTCLASS   			java/nio/charset/spi/CharsetProvider(0x00000000000C3500 shared)
+3CLTEXTCLASS   			java/nio/charset/Charset(0x00000000000C3200 shared)
+3CLTEXTCLASS   			jdk/internal/util/StaticProperty(0x00000000000C2200 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$MapN(0x00000000000C1B00 shared)
+3CLTEXTCLASS   			java/util/ImmutableCollections$AbstractImmutableMap(0x00000000000C1300 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$MapEntry(0x00000000000C0E00 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$EntryIterator(0x00000000000C0A00 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$BaseIterator(0x00000000000C0600 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$Traverser(0x00000000000C0100 shared)
+3CLTEXTCLASS   			java/lang/reflect/ReflectAccess(0x00000000000BFA00 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/LangReflectAccess(0x00000000000BF700 shared)
+3CLTEXTCLASS   			java/lang/reflect/Modifier(0x00000000000BF000 shared)
+3CLTEXTCLASS   			[Ljava/lang/reflect/Method;(0x00000000000BEB00)
+3CLTEXTCLASS   			java/lang/Void(0x00000000000BE900 shared)
+3CLTEXTCLASS   			java/lang/reflect/Array(0x00000000000BE700 shared)
+3CLTEXTCLASS   			[Ljava/util/Map$Entry;(0x00000000000BDD00)
+3CLTEXTCLASS   			java/util/Collections$SynchronizedSet(0x00000000000BD700 shared)
+3CLTEXTCLASS   			java/util/Collections$SynchronizedCollection(0x00000000000BCD00 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$EntrySetView(0x00000000000BC300 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$CollectionView(0x00000000000BBA00 shared)
+3CLTEXTCLASS   			java/util/Properties$EntrySet(0x00000000000BB000 shared)
+3CLTEXTCLASS   			jdk/internal/misc/VM(0x00000000000BAD00 shared)
+3CLTEXTCLASS   			java/lang/StringLatin1(0x00000000000BA200 shared)
+3CLTEXTCLASS   			java/lang/StringBuilder(0x00000000000B8A00 shared)
+3CLTEXTCLASS   			java/lang/AbstractStringBuilder(0x00000000000B7700 shared)
+3CLTEXTCLASS   			java/lang/Appendable(0x00000000000B6000 shared)
+3CLTEXTCLASS   			[Ljava/lang/reflect/Field;(0x00000000000B5E00)
+3CLTEXTCLASS   			java/lang/String$UnsafeHelpers(0x00000000000B5B00 shared)
+3CLTEXTCLASS   			java/lang/VersionProps(0x00000000000B5700 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$ForwardingNode(0x00000000000B4E00 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$ReservationNode(0x00000000000B4B00 shared)
+3CLTEXTCLASS   			java/util/concurrent/locks/LockSupport(0x00000000000B4500 shared)
+3CLTEXTCLASS   			[Ljava/util/concurrent/ConcurrentHashMap$Node;(0x00000000000B4300)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$Node(0x00000000000B3E00 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$CounterCell(0x00000000000B3B00 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/ReflectionFactory(0x00000000000B3800 shared)
+3CLTEXTCLASS   			java/security/AccessController(0x00000000000B2500 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/ReflectionFactory$GetReflectionFactoryAction(0x00000000000B1800 shared)
+3CLTEXTCLASS   			java/security/PrivilegedAction(0x00000000000B1400 shared)
+3CLTEXTCLASS   			[Ljava/util/concurrent/ConcurrentHashMap$Segment;(0x00000000000B1200)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap$Segment(0x00000000000B0F00 shared)
+3CLTEXTCLASS   			java/util/concurrent/locks/ReentrantLock(0x00000000000B0600 shared)
+3CLTEXTCLASS   			java/util/concurrent/locks/Lock(0x00000000000B0300 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentHashMap(0x00000000000AFC00 shared)
+3CLTEXTCLASS   			java/util/concurrent/ConcurrentMap(0x00000000000AD700 shared)
+3CLTEXTCLASS   			java/util/Properties(0x00000000000AD100 shared)
+3CLTEXTCLASS   			java/util/Hashtable(0x00000000000AB800 shared)
+3CLTEXTCLASS   			java/util/Dictionary(0x00000000000AA500 shared)
+3CLTEXTCLASS   			jdk/internal/misc/SharedSecrets(0x00000000000AA200 shared)
+3CLTEXTCLASS   			java/lang/Access(0x00000000000A9100 shared)
+3CLTEXTCLASS   			jdk/internal/misc/JavaLangAccess(0x00000000000A8100 shared)
+3CLTEXTCLASS   			java/lang/VMAccess(0x00000000000A7300 shared)
+3CLTEXTCLASS   			com/ibm/oti/vm/VMLangAccess(0x00000000000A7000 shared)
+3CLTEXTCLASS   			java/lang/Thread$ThreadLock(0x00000000000A6B00 shared)
+3CLTEXTCLASS   			java/lang/ThreadGroup$ChildrenThreadsLock(0x00000000000A6900 shared)
+3CLTEXTCLASS   			java/lang/ThreadGroup$ChildrenGroupsLock(0x00000000000A6700 shared)
+3CLTEXTCLASS   			[Ljava/lang/ThreadGroup;(0x00000000000A6500)
+3CLTEXTCLASS   			[Ljava/lang/Thread;(0x00000000000A6300)
+3CLTEXTCLASS   			jdk/internal/reflect/MethodAccessorImpl(0x00000000000A6100 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/MethodAccessor(0x00000000000A5F00 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/ConstructorAccessorImpl(0x00000000000A5D00 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/ConstructorAccessor(0x00000000000A5B00 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/MagicAccessorImpl(0x00000000000A5900 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodHandles$Lookup(0x00000000000A5600 shared)
+3CLTEXTCLASS   			java/lang/Runtime(0x00000000000A3600 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodHandleResolver(0x00000000000A2B00 shared)
+3CLTEXTCLASS   			java/util/Collections$UnmodifiableSet(0x00000000000A1900 shared)
+3CLTEXTCLASS   			java/util/Collections$EmptyMap(0x00000000000A1300 shared)
+3CLTEXTCLASS   			java/util/Collections$EmptyList(0x00000000000A0B00 shared)
+3CLTEXTCLASS   			java/util/Collections$EmptySet(0x00000000000A0400 shared)
+3CLTEXTCLASS   			java/util/Collections(0x00000000000A0100 shared)
+3CLTEXTCLASS   			java/util/HashMap$TreeNode(0x000000000009E600 shared)
+3CLTEXTCLASS   			java/util/LinkedHashMap$Entry(0x000000000009E000 shared)
+3CLTEXTCLASS   			java/util/Arrays$ArrayItr(0x000000000009DD00 shared)
+3CLTEXTCLASS   			java/util/Iterator(0x000000000009DA00 shared)
+3CLTEXTCLASS   			java/lang/Math(0x000000000009D800 shared)
+3CLTEXTCLASS   			java/util/Arrays$ArrayList(0x000000000009C100 shared)
+3CLTEXTCLASS   			java/util/RandomAccess(0x000000000009BE00 shared)
+3CLTEXTCLASS   			java/util/AbstractList(0x000000000009B200 shared)
+3CLTEXTCLASS   			java/util/List(0x000000000009AF00 shared)
+3CLTEXTCLASS   			java/util/Collections$UnmodifiableCollection(0x0000000000099000 shared)
+3CLTEXTCLASS   			java/util/Arrays(0x0000000000098900 shared)
+3CLTEXTCLASS   			java/util/HashSet(0x0000000000096500 shared)
+3CLTEXTCLASS   			java/util/AbstractSet(0x0000000000095900 shared)
+3CLTEXTCLASS   			java/util/Set(0x0000000000095500 shared)
+3CLTEXTCLASS   			java/util/AbstractCollection(0x0000000000094800 shared)
+3CLTEXTCLASS   			java/util/Collection(0x0000000000094400 shared)
+3CLTEXTCLASS   			java/lang/Iterable(0x0000000000093F00 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodTypeHelper(0x0000000000093B00 shared)
+3CLTEXTCLASS   			com/ibm/oti/util/WeakReferenceNode(0x0000000000093200 shared)
+3CLTEXTCLASS   			java/lang/ref/WeakReference(0x0000000000092F00 shared)
+3CLTEXTCLASS   			java/lang/InternalConstantPool(0x0000000000092C00 shared)
+3CLTEXTCLASS   			java/lang/Module(0x0000000000092800 shared)
+3CLTEXTCLASS   			java/lang/invoke/FieldVarHandle(0x0000000000090400 shared)
+3CLTEXTCLASS   			java/lang/invoke/VarHandleInvokeHandle(0x000000000008FC00 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodHandleCache(0x000000000008F500 shared)
+3CLTEXTCLASS   			java/lang/invoke/VarHandle(0x000000000008F000 shared)
+3CLTEXTCLASS   			java/lang/invoke/VarHandleInternal(0x000000000008DC00 shared)
+3CLTEXTCLASS   			java/lang/invoke/InvokeGenericHandle(0x000000000008CF00 shared)
+3CLTEXTCLASS   			java/lang/invoke/ConstantDoubleHandle(0x000000000008C700 shared)
+3CLTEXTCLASS   			java/lang/invoke/ConstantLongHandle(0x000000000008BF00 shared)
+3CLTEXTCLASS   			java/lang/invoke/ConstantFloatHandle(0x000000000008B700 shared)
+3CLTEXTCLASS   			java/lang/invoke/ConstantIntHandle(0x000000000008AF00 shared)
+3CLTEXTCLASS   			java/lang/invoke/ConstantObjectHandle(0x000000000008A700 shared)
+3CLTEXTCLASS   			java/lang/invoke/ConstantHandle(0x0000000000089E00 shared)
+3CLTEXTCLASS   			java/lang/invoke/PermuteHandle(0x0000000000089800 shared)
+3CLTEXTCLASS   			java/lang/invoke/InsertHandle(0x0000000000088E00 shared)
+3CLTEXTCLASS   			java/lang/invoke/ThunkTuple(0x0000000000088800 shared)
+3CLTEXTCLASS   			java/lang/invoke/PassThroughHandle(0x0000000000088400 shared)
+3CLTEXTCLASS   			java/lang/invoke/MutableCallSite(0x0000000000087E00 shared)
+3CLTEXTCLASS   			java/lang/invoke/VolatileCallSite(0x0000000000087700 shared)
+3CLTEXTCLASS   			java/lang/invoke/CallSite(0x0000000000087100 shared)
+3CLTEXTCLASS   			java/lang/invoke/InvokeExactHandle(0x0000000000086900 shared)
+3CLTEXTCLASS   			java/lang/invoke/VarargsCollectorHandle(0x0000000000085C00 shared)
+3CLTEXTCLASS   			java/lang/invoke/FilterReturnHandle(0x0000000000085200 shared)
+3CLTEXTCLASS   			java/lang/invoke/DynamicInvokerHandle(0x0000000000084A00 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodType(0x0000000000084500 shared)
+3CLTEXTCLASS   			java/lang/invoke/SpreadHandle(0x0000000000082900 shared)
+3CLTEXTCLASS   			java/lang/invoke/CollectHandle(0x0000000000081D00 shared)
+3CLTEXTCLASS   			java/lang/invoke/GuardWithTestHandle(0x0000000000081700 shared)
+3CLTEXTCLASS   			java/lang/invoke/FilterArgumentsHandle(0x0000000000080700 shared)
+3CLTEXTCLASS   			java/lang/invoke/FoldHandle(0x000000000007FD00 shared)
+3CLTEXTCLASS   			java/lang/invoke/ConvertHandle(0x000000000007F400 shared)
+3CLTEXTCLASS   			java/lang/invoke/ReceiverBoundHandle(0x000000000007E800 shared)
+3CLTEXTCLASS   			java/lang/invoke/DirectHandle(0x000000000007DC00 shared)
+3CLTEXTCLASS   			java/lang/invoke/PrimitiveHandle(0x000000000007CA00 shared)
+3CLTEXTCLASS   			java/util/concurrent/locks/AbstractOwnableSynchronizer(0x000000000007C600 shared)
+3CLTEXTCLASS   			java/lang/ref/SoftReference(0x000000000007C300 shared)
+3CLTEXTCLASS   			java/lang/ref/Reference(0x000000000007BC00 shared)
+3CLTEXTCLASS   			java/lang/ThreadGroup(0x000000000007B800 shared)
+3CLTEXTCLASS   			java/lang/Thread$UncaughtExceptionHandler(0x000000000007A900 shared)
+3CLTEXTCLASS   			java/lang/reflect/Constructor(0x0000000000079F00 shared)
+3CLTEXTCLASS   			java/lang/reflect/Method(0x0000000000078A00 shared)
+3CLTEXTCLASS   			java/lang/reflect/Executable(0x0000000000077C00 shared)
+3CLTEXTCLASS   			java/lang/reflect/Field(0x0000000000076800 shared)
+3CLTEXTCLASS   			java/lang/reflect/Member(0x0000000000075600 shared)
+3CLTEXTCLASS   			java/lang/reflect/AccessibleObject(0x0000000000075300 shared)
+3CLTEXTCLASS   			java/lang/Double(0x0000000000074400 shared)
+3CLTEXTCLASS   			java/lang/Long(0x0000000000073900 shared)
+3CLTEXTCLASS   			java/lang/Float(0x0000000000072700 shared)
+3CLTEXTCLASS   			java/lang/Integer(0x0000000000071D00 shared)
+3CLTEXTCLASS   			java/lang/Short(0x0000000000070900 shared)
+3CLTEXTCLASS   			java/lang/Character(0x0000000000070000 shared)
+3CLTEXTCLASS   			java/lang/Byte(0x000000000006E600 shared)
+3CLTEXTCLASS   			java/lang/Number(0x000000000006DD00 shared)
+3CLTEXTCLASS   			java/lang/Boolean(0x000000000006D800 shared)
+3CLTEXTCLASS   			java/lang/ExceptionInInitializerError(0x000000000006D100 shared)
+3CLTEXTCLASS   			java/lang/StackWalker$StackFrameImpl(0x000000000006CA00 shared)
+3CLTEXTCLASS   			java/lang/StackWalker$StackFrame(0x000000000006C600 shared)
+3CLTEXTCLASS   			java/lang/OutOfMemoryError(0x000000000006C300 shared)
+3CLTEXTCLASS   			java/lang/NullPointerException(0x000000000006BF00 shared)
+3CLTEXTCLASS   			java/lang/RuntimeException(0x000000000006BB00 shared)
+3CLTEXTCLASS   			java/lang/NoClassDefFoundError(0x000000000006B800 shared)
+3CLTEXTCLASS   			java/lang/LinkageError(0x000000000006B400 shared)
+3CLTEXTCLASS   			java/lang/ClassNotFoundException(0x000000000006B000 shared)
+3CLTEXTCLASS   			java/lang/ReflectiveOperationException(0x000000000006AC00 shared)
+3CLTEXTCLASS   			java/lang/Exception(0x000000000006A800 shared)
+3CLTEXTCLASS   			java/lang/StackOverflowError(0x000000000006A400 shared)
+3CLTEXTCLASS   			java/lang/VirtualMachineError(0x000000000006A100 shared)
+3CLTEXTCLASS   			java/lang/Error(0x0000000000069E00 shared)
+3CLTEXTCLASS   			[Ljava/lang/Throwable;(0x0000000000069B00)
+3CLTEXTCLASS   			java/lang/Throwable(0x0000000000069800 shared)
+3CLTEXTCLASS   			[Ljava/lang/Package;(0x0000000000068800)
+3CLTEXTCLASS   			java/lang/Package(0x0000000000068500 shared)
+3CLTEXTCLASS   			java/lang/NamedPackage(0x0000000000067800 shared)
+3CLTEXTCLASS   			[Ljava/security/cert/Certificate;(0x0000000000067300)
+3CLTEXTCLASS   			java/security/cert/Certificate(0x0000000000066D00 shared)
+3CLTEXTCLASS   			java/security/CodeSource(0x0000000000066800 shared)
+3CLTEXTCLASS   			java/lang/ClassLoader(0x0000000000065C00 shared)
+3CLTEXTCLASS   			[Ljava/lang/StackTraceElement;(0x0000000000063300)
+3CLTEXTCLASS   			java/lang/StackTraceElement(0x0000000000062C00 shared)
+3CLTEXTCLASS   			java/lang/Thread$TidLock(0x0000000000062900 shared)
+3CLTEXTCLASS   			java/lang/Thread(0x0000000000060D00 shared)
+3CLTEXTCLASS   			java/lang/Runnable(0x0000000000060A00 shared)
+3CLTEXTCLASS   			[Ljava/lang/annotation/Annotation;(0x0000000000060800)
+3CLTEXTCLASS   			java/lang/annotation/Annotation(0x0000000000060600 shared)
+3CLTEXTCLASS   			[Ljava/lang/Class;(0x0000000000060400)
+3CLTEXTCLASS   			[Ljava/io/ObjectStreamField;(0x0000000000060200)
+3CLTEXTCLASS   			java/io/ObjectStreamField(0x000000000005FD00 shared)
+3CLTEXTCLASS   			[[B(0x000000000005F500)
+3CLTEXTCLASS   			java/lang/System(0x000000000005F300 shared)
+3CLTEXTCLASS   			[Ljava/util/HashMap$Node;(0x000000000005DB00)
+3CLTEXTCLASS   			java/util/HashMap$Node(0x000000000005D600 shared)
+3CLTEXTCLASS   			java/util/Map$Entry(0x000000000005D400 shared)
+3CLTEXTCLASS   			[Ljava/lang/String;(0x000000000005CD00)
+3CLTEXTCLASS   			java/util/HashMap(0x000000000005C900 shared)
+3CLTEXTCLASS   			java/util/AbstractMap(0x000000000005AF00 shared)
+3CLTEXTCLASS   			java/util/Map(0x000000000005AC00 shared)
+3CLTEXTCLASS   			jdk/internal/reflect/Reflection(0x000000000005A200 shared)
+3CLTEXTCLASS   			[Ljava/lang/Object;(0x0000000000059800)
+3CLTEXTCLASS   			java/util/Objects(0x0000000000059400 shared)
+3CLTEXTCLASS   			java/lang/invoke/MethodHandle(0x0000000000058D00 shared)
+3CLTEXTCLASS   			jdk/internal/misc/Unsafe(0x0000000000055900 shared)
+3CLTEXTCLASS   			com/ibm/jit/JITHelpers(0x0000000000050A00 shared)
+3CLTEXTCLASS   			java/lang/String$CaseInsensitiveComparator(0x000000000004F400 shared)
+3CLTEXTCLASS   			java/util/Comparator(0x000000000004F100 shared)
+3CLTEXTCLASS   			java/lang/String(0x000000000004E300 shared)
+3CLTEXTCLASS   			java/lang/CharSequence(0x000000000004B900 shared)
+3CLTEXTCLASS   			java/lang/Comparable(0x000000000004B500 shared)
+3CLTEXTCLASS   			[J(0x000000000004B300)
+3CLTEXTCLASS   			long(0x000000000004B100)
+3CLTEXTCLASS   			[I(0x000000000004AF00)
+3CLTEXTCLASS   			int(0x000000000004AD00)
+3CLTEXTCLASS   			[S(0x000000000004AB00)
+3CLTEXTCLASS   			short(0x000000000004A900)
+3CLTEXTCLASS   			[B(0x000000000004A700)
+3CLTEXTCLASS   			byte(0x000000000004A500)
+3CLTEXTCLASS   			[D(0x000000000004A300)
+3CLTEXTCLASS   			double(0x000000000004A100)
+3CLTEXTCLASS   			[F(0x0000000000049F00)
+3CLTEXTCLASS   			float(0x0000000000049D00)
+3CLTEXTCLASS   			[C(0x0000000000049B00)
+3CLTEXTCLASS   			char(0x0000000000049900)
+3CLTEXTCLASS   			[Z(0x0000000000049700)
+3CLTEXTCLASS   			java/lang/Cloneable(0x0000000000049500 shared)
+3CLTEXTCLASS   			boolean(0x0000000000049300)
+3CLTEXTCLASS   			void(0x0000000000048F00)
+3CLTEXTCLASS   			java/lang/Class(0x0000000000048800 shared)
+3CLTEXTCLASS   			java/lang/reflect/Type(0x0000000000044400 shared)
+3CLTEXTCLASS   			java/lang/reflect/GenericDeclaration(0x0000000000044200 shared)
+3CLTEXTCLASS   			java/lang/reflect/AnnotatedElement(0x0000000000043F00 shared)
+3CLTEXTCLASS   			java/io/Serializable(0x0000000000043A00 shared)
+3CLTEXTCLASS   			java/lang/J9VMInternals$ClassInitializationLock(0x0000000000043800 shared)
+3CLTEXTCLASS   			com/ibm/oti/vm/VM(0x0000000000043600 shared)
+3CLTEXTCLASS   			java/lang/J9VMInternals(0x0000000000042600 shared)
+3CLTEXTCLASS   			java/lang/Object(0x0000000000041300 shared)
+2CLTEXTCLLOAD  		Loader jdk/internal/loader/ClassLoaders$PlatformClassLoader(0x00000000F0020F88)
+2CLTEXTCLLOAD  		Loader java/lang/InternalAnonymousClassLoader(0x00000000F0023F88)
+3CLTEXTCLASS   			SampleApp$$Lambda$2/0x0000000000000000(0x0000000000177A00 shared)
+3CLTEXTCLASS   			SampleApp$$Lambda$1/0x0000000000000000(0x00000000001C0100 shared)
+2CLTEXTCLLOAD  		Loader jdk/internal/loader/ClassLoaders$AppClassLoader(0x00000000F0023B38)
+3CLTEXTCLASS   			SampleApp(0x0000000000193A00)
+NULL           ------------------------------------------------------------------------
+0SECTION       Javadump End section
+NULL           =================================
+1TIDMPCOMPLETE Dump completed: 2026/12/16 at 11:50:39:509
+1TIDMPDURATION Approximate time to produce this dump: 15ms
+NULL           ---------------------- END OF DUMP -------------------------------------

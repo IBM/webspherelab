@@ -1,0 +1,101 @@
+0SECTION       TITLE subcomponent dump routine
+NULL           ===============================
+1TISIGINFO     Dump Event "user" (00004000) Received
+1TIDATETIMEUTC Date: 2026/12/15 at 14:22:18:412 (UTC)
+1TIDATETIME    Date: 2026/12/15 at 09:22:18:412
+1TIFILENAME    Javacore filename:    /dumps/javacore.20261215.092218.412.0001.txt
+1TIREQFLAGS    Request Flags: 0x81 (exclusive+prepwalk)
+1TIPROCESSID   Process ID: 142 (0x8E)
+NULL           ------------------------------------------------------------------------
+0SECTION       GPINFO subcomponent dump routine
+NULL           ================================
+2XHOSLEVEL     OS Level         : Linux 5.15.0-101-generic
+3XHNUMCPUS     Number of CPUs   : 4
+NULL           ------------------------------------------------------------------------
+0SECTION       ENVINFO subcomponent dump routine
+NULL           =================================
+1CIJAVAVERSION JRE 17 Linux amd64-64 (build 17.0.10.0+7)
+1CIPRODUCT     IBM Semeru Runtime Certified Edition
+1CIVMVERSION   VM build 20240124_686 - OpenJ9 v0.43.0
+1CIJITMODES    JIT enabled, AOT enabled, FSD disabled
+1CISTARTTIME   JVM start time: 2026/12/15 at 08:00:00:000
+1CIPROCESSID   Process ID: 142 (0x8E)
+1CICMDLINE     /opt/java/semeru/bin/java -XX:-UseContainerSupport -Xgcpolicy:balanced -Xms2048m -Xmx4096m -Xdump:system:events=gpf+abort,filter=java/lang/OutOfMemoryError,range=1..1,request=exclusive+prepwalk+compact,priority=999,file=/dumps/core.%Y%m%d.%H%M%S.%pid.%seq.dmp -Xdump:java:events=user+abort,range=1..3,file=/dumps/javacore.%Y%m%d.%H%M%S.%pid.%seq.txt -javaagent:/opt/instana/agent/bin/instana-standalone-collector.jar -javaagent:/opt/agents/jmx_prometheus_javaagent-1.0.1.jar=9404:/etc/jmx-exporter.yaml -jar /opt/app/application.jar
+1CIUSERARGS    UserArgs:
+2CIUSERARG               -XX:-UseContainerSupport
+2CIUSERARG               -Xgcpolicy:balanced
+2CIUSERARG               -Xms2048m
+2CIUSERARG               -Xmx4096m
+2CIUSERARG               -Xdump:system:events=gpf+abort,filter=java/lang/OutOfMemoryError,range=1..1,request=exclusive+prepwalk+compact,priority=999,file=/dumps/core.%Y%m%d.%H%M%S.%pid.%seq.dmp
+2CIUSERARG               -Xdump:java:events=user+abort,range=1..3,file=/dumps/javacore.%Y%m%d.%H%M%S.%pid.%seq.txt
+2CIUSERARG               -javaagent:/opt/instana/agent/bin/instana-standalone-collector.jar
+2CIUSERARG               -javaagent:/opt/agents/jmx_prometheus_javaagent-1.0.1.jar=9404:/etc/jmx-exporter.yaml
+2CIUSERARG               -jar
+2CIUSERARG               /opt/app/application.jar
+NULL           
+1CIRLIMITS     Resource Limits:
+2CIRLIMIT               RLIMIT_CORE:
+3CIRLIMIT                 Soft limit: 0 (bytes)
+3CIRLIMIT                 Hard limit: unlimited
+2CIRLIMIT               RLIMIT_NOFILE:
+3CIRLIMIT                 Soft limit: 65536
+3CIRLIMIT                 Hard limit: 65536
+2CIRLIMIT               RLIMIT_NPROC:
+3CIRLIMIT                 Soft limit: 32768
+3CIRLIMIT                 Hard limit: 32768
+NULL           
+1CICGROUPS     cgroup information:
+2CICGROUPS     cgroup version: v1
+3CICGRPINFO    cgroup support: FALSE
+3CICGRPINFO    cpu_quota_us: 200000
+3CICGRPINFO    cpu_period_us: 100000
+3CICGRPINFO    cpu_shares: 1024
+3CICGRPINFO    cpu_throttled_count: 158
+3CICGRPINFO    cpu_throttle_ns: 4291845000
+3CICGRPINFO    memory_limit_in_bytes: 8589934592
+NULL           
+1CISYSINFO     Linux System Info:
+2CISYSINFO     core_pattern: /dumps/core.%e.%p.%t
+NULL           ------------------------------------------------------------------------
+0SECTION       MEMORY subcomponent dump routine
+NULL           ================================
+1STHEAPSPACE   Type: Balanced
+1STHEAPTOTAL   Total memory: 4294967296 (4096 MB)
+1STHEAPINUSE   Heap memory in use: 1610612736 (1536 MB)
+1STHEAPFREE    Free heap memory: 2684354560 (2560 MB)
+1MEMUSER       JRE: 2,147,483,648 bytes / 24810 allocations
+NULL           ------------------------------------------------------------------------
+0SECTION       DUMP subcomponent dump routine
+NULL           ==============================
+1XDDUMP        Dump Agent Settings
+2XDAGENT               Dump Event: gpf+abort
+3XDFILTER              Filter: java/lang/OutOfMemoryError
+3XDNAME                Dump Name: /dumps/core.%Y%m%d.%H%M%S.%pid.%seq.dmp
+3XDREQ                 Request: exclusive+prepwalk+compact
+3XDPRI                 Priority: 999
+3XDRANGE               Range: 1..1
+2XDAGENT               Dump Event: user+abort
+3XDNAME                Dump Name: /dumps/javacore.%Y%m%d.%H%M%S.%pid.%seq.txt
+3XDRANGE               Range: 1..3
+NULL           ------------------------------------------------------------------------
+0SECTION       THREADS subcomponent dump routine
+NULL           =================================
+1XMTHDINFO     Thread Details
+NULL
+3XMTHREADINFO      "main" J9VMThread:0x00007F10A4008200, omrthread_t:0x00007F10A4004110, java/lang/Thread:0x00000000E0020180, state:R, rawStateValue:0x1, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x1, isDaemon:false)
+3XMTHREADINFO1            (native thread ID:0x8E, native priority:0x5, native policy:UNKNOWN, vmstate:R, vm thread flags:0x000000a1)
+3XMCPUTIME               CPU usage total: 24.120000000 secs, user: 18.340000000 secs, system: 5.780000000 secs, current category="Application"
+3XMTHREADINFO3           Java callstack:
+4XESTACKTRACE                at com/example/service/OrderProcessor.processBatch(OrderProcessor.java:88)
+4XESTACKTRACE                at com/example/service/OrderProcessor.run(OrderProcessor.java:42)
+4XESTACKTRACE                at com/example/Application.main(Application.java:21)
+NULL
+3XMTHREADINFO      "Instana-Agent-Worker" J9VMThread:0x00007F10A400A400, omrthread_t:0x00007F10A4006320, java/lang/Thread:0x00000000E0041200, state:CW, rawStateValue:0x401, prio=5
+3XMJAVALTHREAD            (java/lang/Thread getId:0x12, isDaemon:true)
+3XMTHREADINFO1            (native thread ID:0x9B, native priority:0x5, native priority:UNKNOWN, vmstate:CW, vm thread flags:0x000000a1)
+3XMCPUTIME               CPU usage total: 1.450000000 secs, user: 1.100000000 secs, system: 0.350000000 secs, current category="Application"
+3XMTHREADINFO3           Java callstack:
+4XESTACKTRACE                at java/lang/Object.wait(Object.java:338)
+4XESTACKTRACE                at com/instana/agent/collector/Scheduler.run(Scheduler.java:115)
+NULL
